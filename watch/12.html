@@ -1,0 +1,84 @@
+<!doctype html><html lang="ru"><head><title>12</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="11.html">← 11</a><a href="index.html">☰</a><a href="13.html">13 →</a></div><h1>12. Спектральная плотность прямоугольного видеоимпульса. Спектральная плотность дельта-функции</h1><h2 id="прямоугольный-видеоимпульс">Прямоугольный видеоимпульс</h2>
+<p>Рассмотрим прямоугольный импульс амплитудой A и длительностью τ,
+симметричный относительно нуля:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">{</mo><mtable><mtr><mtd columnalign="left" style="text-align: left"><mi>A</mi><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><mrow><mo stretchy="true" form="prefix">|</mo><mi>t</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mi>τ</mi><mi>/</mi><mn>2</mn><mo>,</mo></mtd></mtr><mtr><mtd columnalign="left" style="text-align: left"><mn>0</mn><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><mrow><mo stretchy="true" form="prefix">|</mo><mi>t</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>&gt;</mo><mi>τ</mi><mi>/</mi><mn>2</mn><mi>.</mi></mtd></mtr></mtable></mrow></mrow><annotation encoding="application/x-tex">s(t) = \begin{cases}A, &amp; |t| \le \tau/2,\\ 0, &amp; |t| &gt; \tau/2.\end{cases}</annotation></semantics></math></p>
+<p>Его спектральная плотность по прямому преобразованию Фурье:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>τ</mi><mi>/</mi><mn>2</mn></mrow><mrow><mi>τ</mi><mi>/</mi><mn>2</mn></mrow></msubsup><mi>A</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo>−</mo><mi>j</mi><mi>ω</mi><mi>t</mi></mrow></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>=</mo><mi>A</mi><mspace width="0.167em"></mspace><mfrac><msup><mi>e</mi><mrow><mo>−</mo><mi>j</mi><mi>ω</mi><mi>t</mi></mrow></msup><mrow><mo>−</mo><mi>j</mi><mi>ω</mi></mrow></mfrac><msubsup><mo minsize="3.0" maxsize="3.0" stretchy="false" form="prefix">|</mo><mrow><mo>−</mo><mi>τ</mi><mi>/</mi><mn>2</mn></mrow><mrow><mi>τ</mi><mi>/</mi><mn>2</mn></mrow></msubsup><mo>=</mo><mi>A</mi><mspace width="0.167em"></mspace><mfrac><mrow><msup><mi>e</mi><mrow><mi>j</mi><mi>ω</mi><mi>τ</mi><mi>/</mi><mn>2</mn></mrow></msup><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>j</mi><mi>ω</mi><mi>τ</mi><mi>/</mi><mn>2</mn></mrow></msup></mrow><mrow><mi>j</mi><mi>ω</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn><mi>A</mi></mrow><mi>ω</mi></mfrac><mo>sin</mo><mfrac><mrow><mi>ω</mi><mi>τ</mi></mrow><mn>2</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">S(j\omega) = \int_{-\tau/2}^{\tau/2}A\,e^{-j\omega t}\,dt = A\,\frac{e^{-j\omega t}}{-j\omega}\Bigg|_{-\tau/2}^{\tau/2} = A\,\frac{e^{j\omega\tau/2} - e^{-j\omega\tau/2}}{j\omega} = \frac{2A}{\omega}\sin\frac{\omega\tau}{2}.</annotation></semantics></math></p>
+<p>Окончательно:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi><mi>τ</mi><mspace width="0.167em"></mspace><mfrac><mrow><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>ω</mi><mi>τ</mi><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>ω</mi><mi>τ</mi><mi>/</mi><mn>2</mn></mrow></mfrac><mo>=</mo><mi>A</mi><mi>τ</mi><mo>⋅</mo><mtext mathvariant="normal">sinc</mtext><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>ω</mi><mi>τ</mi></mrow><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">S(j\omega) = A\tau\,\frac{\sin(\omega\tau/2)}{\omega\tau/2} = A\tau\cdot\text{sinc}\left(\frac{\omega\tau}{2}\right).</annotation></semantics></math></p>
+<p>Функция вида sin x / x (sinc) встречается и в конспекте как спектр
+одиночного импульса.</p>
+<p><strong>Свойства спектра прямоугольного импульса</strong> (рисунок
+13):</p>
+<ol type="1">
+<li>Спектральная плотность вещественна (импульс чётный), её максимум на
+нулевой частоте:</li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi><mi>τ</mi></mrow><annotation encoding="application/x-tex">S(0) = A\tau</annotation></semantics></math></p>
+<p>– площадь импульса.</p>
+<ol start="2" type="1">
+<li><strong>Нули спектра</strong> находятся на частотах, где sin(ωτ/2) =
+0:</li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ω</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi><mi>n</mi></mrow><mi>τ</mi></mfrac><mo>,</mo><mspace width="1.0em"></mspace><mtext mathvariant="normal">т. е.</mtext><mspace width="1.0em"></mspace><msub><mi>f</mi><mi>n</mi></msub><mo>=</mo><mfrac><mi>n</mi><mi>τ</mi></mfrac><mo>,</mo><mspace width="1.0em"></mspace><mi>n</mi><mo>=</mo><mo>±</mo><mn>1</mn><mo>,</mo><mo>±</mo><mn>2</mn><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">\omega_n = \frac{2\pi n}{\tau}, \quad \text{т. е.} \quad f_n = \frac{n}{\tau}, \quad n = \pm1, \pm2, \ldots</annotation></semantics></math></p>
+<ol start="3" type="1">
+<li><p>Спектр состоит из <strong>главного лепестка</strong> (от −1/τ до
+1/τ) и боковых лепестков, амплитуда которых убывает как 1/ω. Первый
+боковой лепесток примерно на 13 дБ (в 4,6 раза) ниже главного.</p></li>
+<li><p>В главном лепестке сосредоточено около 90 % энергии импульса.
+Поэтому <strong>практическая ширина спектра</strong> прямоугольного
+видеоимпульса:</p></li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>f</mi><mo>≈</mo><mfrac><mn>1</mn><mi>τ</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\Delta f \approx \frac{1}{\tau}.</annotation></semantics></math></p>
+<p>Например, импульс длительностью 1 мкс занимает полосу около 1
+МГц.</p>
+<ol start="5" type="1">
+<li><p>Там, где sinc отрицательна, фаза спектра равна π – отсюда скачки
+фазы на π в нулях.</p></li>
+<li><p>Если импульс сдвинуть по времени (начало в t = 0, а не −τ/2),
+модуль спектра не изменится, а появится линейный фазовый множитель
+e<sup>−jωτ/2</sup> (теорема о сдвиге).</p></li>
+</ol>
+<p><strong>Радиоимпульс</strong> (отрезок гармонического колебания с
+прямоугольной огибающей) имеет такой же по форме спектр, но перенесённый
+на несущую частоту ±f<sub>0</sub> (теорема о смещении спектра). Ширина
+его главного лепестка – 2/τ.</p>
+<h2 id="дельта-функция">Дельта-функция</h2>
+<p><strong>Дельта-функция (функция Дирака) δ(t)</strong> –
+математическая модель бесконечно короткого импульса бесконечной
+амплитуды с единичной площадью:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">{</mo><mtable><mtr><mtd columnalign="left" style="text-align: left"><mi>∞</mi><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><mi>t</mi><mo>=</mo><mn>0</mn><mo>,</mo></mtd></mtr><mtr><mtd columnalign="left" style="text-align: left"><mn>0</mn><mo>,</mo></mtd><mtd columnalign="left" style="text-align: left"><mi>t</mi><mo>≠</mo><mn>0</mn><mo>,</mo></mtd></mtr></mtable></mrow><mspace width="2.0em"></mspace><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>∞</mi></msubsup><mi>δ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>=</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">\delta(t) = \begin{cases}\infty, &amp; t = 0,\\ 0, &amp; t \ne 0,\end{cases} \qquad \int_{-\infty}^{\infty}\delta(t)\,dt = 1.</annotation></semantics></math></p>
+<p>Её можно получить как предел прямоугольного импульса амплитудой 1/τ и
+длительностью τ при τ → 0 (площадь остаётся равной 1).</p>
+<p>Важнейшее <strong>фильтрующее (стробирующее) свойство:</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>∞</mi></msubsup><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>δ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>=</mo><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\int_{-\infty}^{\infty}s(t)\,\delta(t - t_0)\,dt = s(t_0)</annotation></semantics></math></p>
+<p>– дельта-функция «вырезает» значение сигнала в точке t<sub>0</sub>.
+Это свойство лежит в основе описания дискретизации.</p>
+<p><strong>Спектральная плотность дельта-функции:</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>δ</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>∞</mi></msubsup><mi>δ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo>−</mo><mi>j</mi><mi>ω</mi><mi>t</mi></mrow></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>=</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>j</mi><mi>ω</mi><mo>⋅</mo><mn>0</mn></mrow></msup><mo>=</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">S_\delta(j\omega) = \int_{-\infty}^{\infty}\delta(t)\,e^{-j\omega t}\,dt = e^{-j\omega\cdot0} = 1.</annotation></semantics></math></p>
+<p>То есть спектр дельта-функции <strong>равномерный (белый) на всех
+частотах</strong> от −∞ до +∞: она содержит гармоники всех частот с
+одинаковой амплитудой и нулевой фазой. Это согласуется с правилом «чем
+короче импульс, тем шире спектр»: при τ → 0 главный лепесток sinc (до
+частоты 1/τ) расширяется до бесконечности, а спектральная плотность Aτ =
+1 становится постоянной.</p>
+<p>Для смещённой дельта-функции δ(t − t<sub>0</sub>): S(jω) =
+e<sup>−jωt<sub>0</sub></sup> – модуль по-прежнему равен 1, фаза
+линейна.</p>
+<p><strong>Практическое значение:</strong></p>
+<ul>
+<li>отклик цепи на δ(t) – <strong>импульсная характеристика</strong>
+h(t); её преобразование Фурье даёт частотную характеристику цепи
+K(jω);</li>
+<li>короткий импульс используют как испытательный сигнал, «проверяющий»
+цепь сразу на всех частотах;</li>
+<li>импульсные помехи (молнии, искрение) близки к дельта-импульсам и
+потому имеют очень широкий спектр, проникая в любой приёмник;</li>
+<li>последовательность дельта-импульсов – математическая модель
+дискретизации (вопрос 33).</li>
+</ul>
+<p><strong>Двойственность:</strong> постоянному сигналу s(t) = 1
+соответствует спектр 2πδ(ω) – вся энергия на нулевой частоте. Бесконечно
+короткому импульсу – бесконечно широкий спектр, бесконечно длинному
+сигналу – бесконечно узкий.</p>
+<div class="n"><a href="11.html">← 11</a><a href="index.html">☰</a><a href="13.html">13 →</a></div></body></html>

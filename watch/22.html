@@ -1,0 +1,88 @@
+<!doctype html><html lang="ru"><head><title>22</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="21.html">← 21</a><a href="index.html">☰</a><a href="23.html">23 →</a></div><h1>22. Детектирование АМ сигналов</h1><p><strong>Детектирование (демодуляция)</strong> – процесс, обратный
+модуляции: выделение из модулированного высокочастотного сигнала
+исходного модулирующего (низкочастотного) сигнала. Для АМ-сигнала задача
+детектора – выделить <strong>огибающую</strong> U(t) = U<sub>0</sub>[1 +
+m s(t)].</p>
+<p>Как и модуляция, детектирование <strong>невозможно в линейной цепи с
+постоянными параметрами</strong>: спектр АМ-сигнала сосредоточен вблизи
+ω<sub>0</sub>, а нужный сигнал – на низких частотах Ω. Чтобы получить
+новые (низкие) частоты, нужен нелинейный (или параметрический) элемент –
+диод, транзистор – либо перемножитель.</p>
+<p>Детектор состоит из двух частей: - <strong>нелинейного (или
+параметрического) элемента</strong>, который преобразует спектр и
+создаёт низкочастотные составляющие; - <strong>фильтра нижних частот
+(ФНЧ)</strong>, который подавляет высокочастотные составляющие и
+выделяет сигнал сообщения.</p>
+<h2 id="амплитудный-диодный-детектор-детектор-огибающей">Амплитудный
+диодный детектор (детектор огибающей)</h2>
+<p>Самая распространённая схема – последовательный диодный детектор
+(рисунок 23). Она применялась ещё в детекторных приёмниках, работающих
+без питания (конспект, лекция 9).</p>
+<p><strong>Принцип работы:</strong></p>
+<ol type="1">
+<li>Диод VD пропускает ток только в одном направлении и <strong>отсекает
+отрицательные полуволны</strong> высокочастотного колебания. После диода
+остаются положительные импульсы, амплитуда которых меняется по закону
+огибающей.</li>
+<li>Конденсатор C заряжается через открытый диод почти до пикового
+значения каждого высокочастотного импульса. В паузах, когда диод закрыт,
+конденсатор медленно разряжается через резистор R.</li>
+<li>В результате напряжение на нагрузке RC «следит» за пиками
+ВЧ-колебаний, т. е. повторяет <strong>огибающую</strong> (амплитудный
+линейный диодный детектор, конспект). Остаточные ВЧ-пульсации
+отфильтровываются.</li>
+</ol>
+<p><strong>Условие выбора постоянной времени</strong> τ = RC:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><msub><mi>f</mi><mn>0</mn></msub></mfrac><mo>≪</mo><mi>R</mi><mi>C</mi><mo>≪</mo><mfrac><mn>1</mn><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{1}{f_0} \ll RC \ll \frac{1}{F_{max}}.</annotation></semantics></math></p>
+<ul>
+<li>RC должна быть много больше периода несущей, чтобы конденсатор не
+успевал разряжаться между пиками ВЧ (хорошее сглаживание);</li>
+<li>и много меньше периода самой высокой частоты сообщения, чтобы
+конденсатор успевал разряжаться вслед за уменьшением огибающей. Иначе
+возникают искажения: огибающая «срезается» на спадах.</li>
+</ul>
+<p><strong>Режимы работы:</strong> - <strong>квадратичное
+детектирование</strong> – при малых сигналах (менее 0,1 В), рабочая
+точка на квадратичном участке ВАХ; выходное напряжение пропорционально
+квадрату амплитуды, возникают нелинейные искажения; - <strong>линейное
+детектирование</strong> – при больших сигналах (более 0,5–1 В): диод
+работает как ключ, выходное напряжение пропорционально амплитуде,
+искажения малы. Поэтому перед детектором сигнал усиливают.</p>
+<p><strong>Коэффициент передачи</strong> детектора K<sub>д</sub> =
+U<sub>вых</sub>/(mU<sub>0</sub>), для хорошего диодного детектора
+0,7–0,9.</p>
+<p><strong>Ограничения:</strong> диодный детектор работает только при m
+≤ 1. Для БМ и ОБП он непригоден, так как огибающая этих сигналов не
+повторяет сообщение.</p>
+<h2 id="синхронный-когерентный-детектор">Синхронный (когерентный)
+детектор</h2>
+<p><strong>Синхронное детектирование</strong> (конспект) – АМ-сигнал
+перемножается с опорным колебанием, совпадающим с несущей по частоте и
+фазе, после чего ФНЧ выделяет низкочастотную составляющую (рисунок
+24).</p>
+<p>Математически (конспект):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>m</mi><mo>cos</mo><mi>Ω</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>⋅</mo><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>A</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>m</mi><mo>cos</mo><mi>Ω</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>A</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>m</mi><mo>cos</mo><mi>Ω</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mn>2</mn><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">A_0(1 + m\cos\Omega t)\cos\omega_0 t\cdot\cos\omega_0 t = \frac{1}{2}A_0(1 + m\cos\Omega t) + \frac{1}{2}A_0(1 + m\cos\Omega t)\cos 2\omega_0 t.</annotation></semantics></math></p>
+<p>После ФНЧ остаётся</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mrow><mi>н</mi><mi>ч</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>A</mi><mn>0</mn></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>A</mi><mn>0</mn></msub><mi>m</mi><mo>cos</mo><mi>Ω</mi><mi>t</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">U_{нч} = \frac{1}{2}A_0 + \frac{1}{2}A_0m\cos\Omega t,</annotation></semantics></math></p>
+<p>т. е. постоянная составляющая и полезный сигнал.</p>
+<p>Если опорное колебание сдвинуто по фазе на φ, выход умножается на cos
+φ: при φ = 90° сигнал пропадает. Поэтому опорное колебание формируют
+системой фазовой автоподстройки частоты (ФАПЧ) или восстанавливают из
+принятого сигнала.</p>
+<p><strong>Достоинства синхронного детектора:</strong> - линейность при
+любых уровнях сигнала; - лучшая помехоустойчивость при малых отношениях
+сигнал/шум (нет порогового эффекта); - возможность детектировать БМ и
+ОБП.</p>
+<p><strong>Недостаток</strong> – сложность: нужен генератор опорной
+несущей, синхронизированный с передатчиком.</p>
+<h2 id="другие-детекторы">Другие детекторы</h2>
+<ul>
+<li><strong>транзисторный детектор</strong> – детектирование совмещено с
+усилением;</li>
+<li><strong>цифровое детектирование</strong> – после АЦП огибающая
+вычисляется программно:</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msqrt><mrow><msup><mi>I</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msup><mi>Q</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msqrt></mrow><annotation encoding="application/x-tex">A(t) = \sqrt{I^2(t) + Q^2(t)}</annotation></semantics></math></p>
+<p>по квадратурным составляющим (приёмники с цифровой обработкой
+сигнала, конспект).</p>
+<div class="n"><a href="21.html">← 21</a><a href="index.html">☰</a><a href="23.html">23 →</a></div></body></html>

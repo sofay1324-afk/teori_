@@ -1,0 +1,102 @@
+<!doctype html><html lang="ru"><head><title>36</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="35.html">← 35</a><a href="index.html">☰</a><span></span></div><h1>36. Перечислите основные характеристики АЦП</h1><p>Характеристики АЦП делятся на <strong>статические</strong> (описывают
+точность при медленно меняющемся сигнале), <strong>динамические</strong>
+(поведение на быстро меняющемся сигнале) и
+<strong>эксплуатационные</strong>.</p>
+<h2 id="передаточная-характеристика">1. Передаточная характеристика</h2>
+<p>Зависимость выходного кода от входного напряжения N =
+f(U<sub>вх</sub>). Для идеального АЦП это равномерная ступенчатая
+функция (рисунок 32, слева), все ступени одинаковой ширины – 1 ЕМР:</p>
+<ul>
+<li>однополярный режим:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">⌊</mo><msup><mn>2</mn><mi>n</mi></msup><mfrac displaystyle="true"><msub><mi>U</mi><mrow><mi>в</mi><mi>х</mi></mrow></msub><msub><mi>U</mi><mrow><mi>о</mi><mi>п</mi></mrow></msub></mfrac><mo stretchy="true" form="postfix">⌋</mo></mrow></mrow><annotation encoding="application/x-tex">N = \left\lfloor 2^n\dfrac{U_{вх}}{U_{оп}}\right\rfloor</annotation></semantics></math>;</li>
+<li>биполярный режим:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">⌊</mo><msup><mn>2</mn><mi>n</mi></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>5</mn><mo>+</mo><mfrac displaystyle="true"><msub><mi>U</mi><mrow><mi>в</mi><mi>х</mi></mrow></msub><msub><mi>U</mi><mrow><mi>о</mi><mi>п</mi></mrow></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">⌋</mo></mrow></mrow><annotation encoding="application/x-tex">N = \left\lfloor 2^n\left(0{,}5 + \dfrac{U_{вх}}{U_{оп}}\right)\right\rfloor</annotation></semantics></math>
+(ИКМ-кодер стенда NI ELVIS II, лабораторная работа № 1).</li>
+</ul>
+<h2 id="статические-характеристики">2. Статические характеристики</h2>
+<ol type="1">
+<li><strong>Разрядность (n)</strong> – число бит выходного кода; число
+уровней 2<sup>n</sup> (вопрос 34).</li>
+<li><strong>Разрешающая способность (ЕМР, LSB)</strong> – шаг
+квантования ΔU = U<sub>диап</sub>/2<sup>n</sup>.</li>
+<li><strong>Диапазон входного напряжения</strong> (шкала): однополярный
+(0…U<sub>оп</sub>) или биполярный (±U<sub>оп</sub>/2); <strong>опорное
+напряжение</strong> U<sub>оп</sub> (U<sub>RF</sub>).</li>
+<li><strong>Погрешность квантования</strong> – неустранимая методическая
+погрешность ±½ ЕМР.</li>
+<li><strong>Погрешность смещения нуля (offset error)</strong> – сдвиг
+всей характеристики по горизонтали: при нулевом входном напряжении код
+отличается от расчётного (рисунок 32, справа). В лабораторной работе
+смещение составило около −1,7 ЕМР.</li>
+<li><strong>Погрешность коэффициента преобразования (усиления, полной
+шкалы, gain error)</strong> – отличие наклона реальной характеристики от
+идеального; приводит к отклонению на краю шкалы. Связана с неточностью
+опорного напряжения.</li>
+<li><strong>Интегральная нелинейность (INL)</strong> – максимальное
+отклонение реальной передаточной характеристики от идеальной прямой
+(после устранения смещения и погрешности усиления), в ЕМР.</li>
+<li><strong>Дифференциальная нелинейность (DNL)</strong> – максимальное
+отличие ширины реальной ступени от идеального значения 1 ЕМР. При DNL
+&lt; −1 ЕМР возможны <strong>пропущенные коды</strong> – некоторые
+кодовые комбинации никогда не появляются на выходе.</li>
+<li><strong>Монотонность</strong> – выходной код не уменьшается при
+увеличении входного напряжения.</li>
+<li><strong>Абсолютная погрешность</strong> – суммарное отклонение
+реального кода от идеального с учётом всех составляющих.</li>
+<li><strong>Температурный дрейф</strong> нуля и коэффициента
+преобразования.</li>
+</ol>
+<h2 id="динамические-характеристики">3. Динамические характеристики</h2>
+<ol type="1">
+<li><strong>Время преобразования</strong> t<sub>пр</sub> – от начала
+преобразования до появления выходного кода.</li>
+<li><strong>Частота дискретизации (максимальная частота
+преобразования)</strong> f<sub>д</sub> – число выборок в секунду (выб/с,
+SPS), определяет максимальную частоту сигнала F<sub>max</sub> ≤
+f<sub>д</sub>/2.</li>
+<li><strong>Апертурное время (время выборки)</strong> – время, в течение
+которого существует неопределённость момента взятия отсчёта.
+<strong>Апертурная неопределённость (джиттер)</strong> ограничивает
+точность оцифровки быстрых сигналов: за время джиттера сигнал не должен
+меняться более чем на ½ ЕМР.</li>
+<li><strong>Полоса пропускания входа</strong> – частота, на которой
+амплитуда снижается на 3 дБ.</li>
+<li><strong>Отношение сигнал/шум (SNR)</strong> – для идеального АЦП
+6,02n + 1,76 дБ.</li>
+<li><strong>SINAD</strong> – отношение сигнала к сумме шумов и
+искажений.</li>
+<li><strong>Эффективное число разрядов (ENOB)</strong> – «реальная»
+разрядность с учётом шумов и искажений: ENOB = (SINAD − 1,76)/6,02.</li>
+<li><strong>Коэффициент гармоник (THD)</strong> и <strong>динамический
+диапазон, свободный от паразитных составляющих (SFDR)</strong>.</li>
+<li><strong>Время восстановления после перегрузки</strong>, задержка
+конвейера (для конвейерных АЦП).</li>
+</ol>
+<h2 id="эксплуатационные-и-интерфейсные-характеристики">4.
+Эксплуатационные и интерфейсные характеристики</h2>
+<ol type="1">
+<li><strong>Тип (архитектура) АЦП</strong> – параллельный,
+последовательного приближения, сигма-дельта, интегрирующий, конвейерный
+(вопрос 35).</li>
+<li><strong>Тип выходного интерфейса</strong> – параллельный или
+последовательный (SPI, I²C, ИКМ-поток с сигналами CLK и FS).</li>
+<li><strong>Входное сопротивление и входная ёмкость.</strong></li>
+<li><strong>Напряжение питания и потребляемая мощность.</strong></li>
+<li><strong>Наличие встроенных узлов</strong> – источник опорного
+напряжения, УВХ, мультиплексор входов, усилитель.</li>
+<li><strong>Диапазон рабочих температур</strong>, тип корпуса,
+стоимость.</li>
+</ol>
+<h2 id="как-определяются-характеристики-на-практике">Как определяются
+характеристики на практике</h2>
+<p>В лабораторной работе № 1 по экспериментальной передаточной
+характеристике 8-разрядного АЦП ИКМ-кодера определялись:</p>
+<ul>
+<li>опорное напряжение – по наклону характеристики: U<sub>RF</sub> =
+2<sup>n</sup>/k ≈ 5 В;</li>
+<li>шаг квантования (разрешение) – около 19,5 мВ;</li>
+<li>границы линейного участка (от −2,46 до +2,51 В);</li>
+<li>смещение нуля и нелинейность.</li>
+</ul>
+<p>Это и есть основные статические характеристики АЦП.</p>
+<div class="n"><a href="35.html">← 35</a><a href="index.html">☰</a><span></span></div></body></html>

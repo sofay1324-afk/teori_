@@ -1,0 +1,77 @@
+<!doctype html><html lang="ru"><head><title>9</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="8.html">← 8</a><a href="index.html">☰</a><a href="10.html">10 →</a></div><h1>9. Что такое отношение сигнал/шум в цифровых системах? Как оно связано с вероятностью ошибки?</h1><p>В цифровых системах важна не мощность сигнала как таковая, а то,
+сколько энергии приходится на каждый переданный бит по сравнению с
+уровнем шума. Поэтому используют нормированное отношение:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>E</mi><mi>b</mi></msub><msub><mi>N</mi><mn>0</mn></msub></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">\frac{E_b}{N_0},</annotation></semantics></math></p>
+<p>где:</p>
+<ul>
+<li><strong>E<sub>b</sub></strong> – энергия сигнала, приходящаяся на
+один бит:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>b</mi></msub><mo>=</mo><msub><mi>P</mi><mi>с</mi></msub><mo>⋅</mo><msub><mi>T</mi><mi>b</mi></msub><mo>=</mo><mfrac displaystyle="true"><msub><mi>P</mi><mi>с</mi></msub><mi>R</mi></mfrac></mrow><annotation encoding="application/x-tex">E_b = P_с\cdot T_b = \dfrac{P_с}{R}</annotation></semantics></math>
+(P<sub>с</sub> – мощность сигнала, T<sub>b</sub> – длительность бита, R
+– скорость передачи);</li>
+<li><strong>N<sub>0</sub></strong> – односторонняя спектральная
+плотность мощности белого шума, Вт/Гц.</li>
+</ul>
+<p>Связь с обычным SNR:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>P</mi><mi>с</mi></msub><msub><mi>P</mi><mi>ш</mi></msub></mfrac><mo>=</mo><mfrac><msub><mi>E</mi><mi>b</mi></msub><msub><mi>N</mi><mn>0</mn></msub></mfrac><mo>⋅</mo><mfrac><mi>R</mi><mi>F</mi></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">\frac{P_с}{P_ш} = \frac{E_b}{N_0}\cdot\frac{R}{F},</annotation></semantics></math></p>
+<p>где F – полоса приёмника. Удобство E<sub>b</sub>/N<sub>0</sub> в том,
+что оно позволяет честно сравнивать системы с разной скоростью и шириной
+полосы.</p>
+<h2 id="вероятность-ошибки">Вероятность ошибки</h2>
+<p>При приёме каждого символа приёмник принимает решение «0» или «1»,
+сравнивая результат обработки с порогом. Шум случайно смещает принятое
+значение. Если шум достаточно велик, значение переходит через порог –
+возникает ошибка. Для гауссовского шума вероятность такого события
+выражается через функцию ошибок.</p>
+<p>Для <strong>оптимального когерентного приёма</strong> в канале с
+белым гауссовским шумом:</p>
+<ul>
+<li><strong>двоичная фазовая манипуляция (ФМн-2, BPSK)</strong> –
+противоположные сигналы, самый помехоустойчивый вариант:</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>о</mi><mi>ш</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mspace width="0.167em"></mspace><mtext mathvariant="normal">erfc</mtext><msqrt><mfrac><msub><mi>E</mi><mi>b</mi></msub><msub><mi>N</mi><mn>0</mn></msub></mfrac></msqrt><mo>=</mo><mi>Q</mi><mrow><mo stretchy="true" form="prefix">(</mo><msqrt><mfrac><mrow><mn>2</mn><msub><mi>E</mi><mi>b</mi></msub></mrow><msub><mi>N</mi><mn>0</mn></msub></mfrac></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><mo>;</mo></mrow><annotation encoding="application/x-tex">P_{ош} = \frac{1}{2}\,\text{erfc}\sqrt{\frac{E_b}{N_0}} = Q\left(\sqrt{\frac{2E_b}{N_0}}\right);</annotation></semantics></math></p>
+<ul>
+<li><strong>двоичная частотная манипуляция (ЧМн-2) и амплитудная (АМн)
+при когерентном приёме</strong> – ортогональные сигналы, для той же
+ошибки нужно на 3 дБ больше энергии:</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>о</mi><mi>ш</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mspace width="0.167em"></mspace><mtext mathvariant="normal">erfc</mtext><msqrt><mfrac><msub><mi>E</mi><mi>b</mi></msub><mrow><mn>2</mn><msub><mi>N</mi><mn>0</mn></msub></mrow></mfrac></msqrt><mo>;</mo></mrow><annotation encoding="application/x-tex">P_{ош} = \frac{1}{2}\,\text{erfc}\sqrt{\frac{E_b}{2N_0}};</annotation></semantics></math></p>
+<ul>
+<li><strong>ЧМн-2 при некогерентном приёме:</strong></li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>о</mi><mi>ш</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>exp</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mfrac><msub><mi>E</mi><mi>b</mi></msub><mrow><mn>2</mn><msub><mi>N</mi><mn>0</mn></msub></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">P_{ош} = \frac{1}{2}\exp\left(-\frac{E_b}{2N_0}\right).</annotation></semantics></math></p>
+<p>Графики этих зависимостей приведены на рисунке 10.</p>
+<h2 id="выводы-из-графиков">Выводы из графиков</h2>
+<ol type="1">
+<li><p><strong>Вероятность ошибки очень быстро (экспоненциально) убывает
+с ростом отношения сигнал/шум.</strong> Например, для ФМн-2:</p>
+<ul>
+<li>при E<sub>b</sub>/N<sub>0</sub> = 4 дБ P<sub>ош</sub> ≈
+10<sup>−2</sup>;</li>
+<li>при 7 дБ – около 10<sup>−3</sup>;</li>
+<li>при 9,6 дБ – 10<sup>−5</sup>;</li>
+<li>при 10,5 дБ – 10<sup>−6</sup>.</li>
+</ul>
+<p>Значит, добавка всего 2–3 дБ уменьшает число ошибок в десятки–сотни
+раз.</p></li>
+<li><p><strong>Пороговый эффект:</strong> при высоком SNR ошибок
+практически нет, а при уменьшении SNR ниже некоторого порога связь
+быстро деградирует.</p></li>
+<li><p><strong>Вид модуляции определяет помехоустойчивость:</strong> ФМн
+выигрывает у ЧМн и АМн около 3 дБ при когерентном приёме.
+Многопозиционные виды (ФМ-8, КАМ-16, КАМ-64) передают больше бит на
+символ, но требуют большего отношения сигнал/шум.</p></li>
+<li><p><strong>Предел Шеннона:</strong> безошибочная передача
+теоретически возможна при E<sub>b</sub>/N<sub>0</sub> ≥ −1,6 дБ (ln 2).
+Современные коды (турбо, LDPC) подходят к этому пределу на доли
+децибела.</p></li>
+</ol>
+<p><strong>Связь с качеством:</strong> в цифровых системах качество
+задают допустимой вероятностью ошибки (коэффициентом ошибок по битам,
+BER):</p>
+<ul>
+<li>для передачи речи допустимо 10<sup>−3</sup>–10<sup>−4</sup>;</li>
+<li>для передачи данных требуется 10<sup>−6</sup>–10<sup>−9</sup> и
+лучше, что обеспечивается с помощью помехоустойчивого кодирования.</li>
+</ul>
+<div class="n"><a href="8.html">← 8</a><a href="index.html">☰</a><a href="10.html">10 →</a></div></body></html>

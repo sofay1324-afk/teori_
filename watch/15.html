@@ -1,0 +1,118 @@
+<!doctype html><html lang="ru"><head><title>15</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="14.html">← 14</a><a href="index.html">☰</a><a href="16.html">16 →</a></div><h1>15. Спектральный состав АМ-сигналов. Сигналы с балансной и однополосной модуляцией</h1><h2 id="спектр-однотонального-ам-сигнала">Спектр однотонального
+АМ-сигнала</h2>
+<p>Раскроем произведение в выражении однотонального АМ-сигнала по
+формуле произведения косинусов (конспект):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>cos</mo><mi>A</mi><mo>cos</mo><mi>B</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>−</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mo>;</mo></mrow><annotation encoding="application/x-tex">\cos A\cos B = \frac{1}{2}[\cos(A + B) + \cos(A - B)];</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>А</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><mfrac><mrow><mi>m</mi><msub><mi>U</mi><mn>0</mn></msub></mrow><mn>2</mn></mfrac><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mo>+</mo><mfrac><mrow><mi>m</mi><msub><mi>U</mi><mn>0</mn></msub></mrow><mn>2</mn></mfrac><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>−</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{АМ}(t) = U_0\cos\omega_0 t + \frac{mU_0}{2}\cos(\omega_0 + \Omega)t + \frac{mU_0}{2}\cos(\omega_0 - \Omega)t.</annotation></semantics></math></p>
+<p>Таким образом, спектр однотонального АМ-сигнала содержит <strong>три
+составляющие</strong> (рисунок 16, вверху слева):</p>
+<ol type="1">
+<li><strong>несущую</strong> с частотой ω<sub>0</sub> и амплитудой
+U<sub>0</sub>;</li>
+<li><strong>верхнюю боковую</strong> составляющую с частотой
+ω<sub>0</sub> + Ω и амплитудой mU<sub>0</sub>/2;</li>
+<li><strong>нижнюю боковую</strong> составляющую с частотой
+ω<sub>0</sub> − Ω и такой же амплитудой mU<sub>0</sub>/2.</li>
+</ol>
+<h2 id="спектр-при-сложном-модулирующем-сигнале">Спектр при сложном
+модулирующем сигнале</h2>
+<p>Если сообщение – сложный сигнал со спектром от F<sub>min</sub> до
+F<sub>max</sub> (например, речь: 300–3400 Гц), то каждой его
+составляющей Ω<sub>i</sub> соответствует пара боковых частот
+ω<sub>0</sub> ± Ω<sub>i</sub>. В результате образуются <strong>верхняя и
+нижняя боковые полосы</strong> – копии спектра сообщения, расположенные
+симметрично относительно несущей. Верхняя полоса повторяет спектр
+сообщения, нижняя – его зеркальное отображение (рисунок 16, вверху
+справа).</p>
+<p>Ширина спектра АМ-сигнала равна удвоенной максимальной частоте
+сообщения:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>F</mi><mrow><mi>А</mi><mi>М</mi></mrow></msub><mo>=</mo><mn>2</mn><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">\Delta F_{АМ} = 2F_{max}.</annotation></semantics></math></p>
+<p>Например, при передаче речи с F<sub>max</sub> = 3,4 кГц полоса
+АМ-сигнала равна 6,8 кГц. В радиовещании на длинных и средних волнах
+каналы разнесены на 9–10 кГц (F<sub>max</sub> ≈ 4,5 кГц).</p>
+<h2 id="энергетические-соотношения-конспект-лекция-13">Энергетические
+соотношения (конспект, лекция 13)</h2>
+<p>Энергетическое соотношение при АМ описывает распределение мощности
+между несущей и боковыми полосами. Средняя мощность однотонального
+АМ-сигнала (на сопротивлении 1 Ом):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>А</mi><mi>М</mi></mrow></msub><mo>=</mo><mfrac><msubsup><mi>U</mi><mn>0</mn><mn>2</mn></msubsup><mn>2</mn></mfrac><mo>+</mo><mn>2</mn><mo>⋅</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>m</mi><msub><mi>U</mi><mn>0</mn></msub></mrow><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><msub><mi>P</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><msup><mi>m</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>P</mi><mn>0</mn></msub><mo>=</mo><mfrac><msubsup><mi>U</mi><mn>0</mn><mn>2</mn></msubsup><mn>2</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">P_{АМ} = \frac{U_0^2}{2} + 2\cdot\frac{1}{2}\left(\frac{mU_0}{2}\right)^2 = P_0\left(1 + \frac{m^2}{2}\right), \qquad P_0 = \frac{U_0^2}{2}.</annotation></semantics></math></p>
+<p>Доля мощности, приходящаяся на обе боковые полосы:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>P</mi><mrow><mi>б</mi><mi>о</mi><mi>к</mi></mrow></msub><msub><mi>P</mi><mrow><mi>А</mi><mi>М</mi></mrow></msub></mfrac><mo>=</mo><mfrac><mrow><msup><mi>m</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>m</mi><mn>2</mn></msup><mi>/</mi><mn>2</mn></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{P_{бок}}{P_{АМ}} = \frac{m^2/2}{1 + m^2/2}.</annotation></semantics></math></p>
+<p>Даже при предельной глубине модуляции m = 1 <strong>66,7 % мощности
+приходится на несущее колебание</strong>, которое не содержит
+информации, а <strong>на обе боковые полосы – только 33,3 %</strong>.
+При реальной средней глубине модуляции речевых сигналов (m ≈ 0,3) на
+боковые полосы приходится всего около 4 % мощности. Это главный
+энергетический недостаток АМ, который устраняют балансная и однополосная
+модуляция.</p>
+<h2 id="балансная-модуляция-бм">Балансная модуляция (БМ)</h2>
+<p><strong>Балансная модуляция</strong> – АМ с <strong>подавлением
+несущего колебания</strong> (полным или частичным) (конспект).
+Модулированный сигнал получается простым перемножением модулирующего
+сигнала и несущей:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>Б</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{БМ}(t) = U_0\,s(t)\cos\omega_0 t.</annotation></semantics></math></p>
+<p>Для однотонального сигнала:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>Б</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mo>cos</mo><mi>Ω</mi><mi>t</mi><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>=</mo><mfrac><msub><mi>U</mi><mn>0</mn></msub><mn>2</mn></mfrac><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mo>+</mo><mfrac><msub><mi>U</mi><mn>0</mn></msub><mn>2</mn></mfrac><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>−</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{БМ}(t) = U_0\cos\Omega t\cos\omega_0 t = \frac{U_0}{2}\cos(\omega_0 + \Omega)t + \frac{U_0}{2}\cos(\omega_0 - \Omega)t.</annotation></semantics></math></p>
+<p>Спектр содержит только две боковые полосы, несущей нет (рисунок 16,
+внизу слева). Ширина полосы такая же, как у АМ: 2F<sub>max</sub>. Вся
+мощность передатчика идёт на боковые полосы, несущие информацию; при БМ
+улучшается энергетический показатель.</p>
+<p>Особенность временной формы (рисунок 17): огибающая БМ-сигнала
+повторяет не s(t), а |s(t)|. В моменты, когда модулирующий сигнал
+проходит через ноль, огибающая биений обращается в ноль, а <strong>фаза
+высокочастотного заполнения скачком изменяется на 180°</strong>
+(изменяется знак косинуса) (конспект). Поэтому простой диодный детектор
+для БМ не подходит – нужен синхронный детектор с восстановлением
+несущей.</p>
+<p>Для формирования БМ используют <strong>балансные и кольцевые
+модуляторы</strong> (диодный мост, трансформаторы, конспект): за счёт
+симметричной схемы несущая компенсируется на выходе.</p>
+<h2 id="однополосная-модуляция-обп">Однополосная модуляция (ОБП)</h2>
+<p><strong>Однополосная модуляция</strong> позволяет повысить
+энергетическую эффективность ещё больше (конспект). Поскольку обе
+боковые полосы несут одну и ту же информацию, <strong>можно убрать
+несущую и одну боковую полосу</strong>. Остаётся только верхняя (ВБП)
+или нижняя (НБП) боковая полоса (рисунок 16, внизу справа):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>О</mi><mi>Б</mi><mi>П</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><msub><mi>U</mi><mn>0</mn></msub><mn>2</mn></mfrac><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mspace width="1.0em"></mspace><mtext mathvariant="normal">(однотональный сигнал, верхняя боковая)</mtext><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{ОБП}(t) = \frac{U_0}{2}\cos(\omega_0 + \Omega)t \quad \text{(однотональный сигнал, верхняя боковая)}.</annotation></semantics></math></p>
+<p>Ширина спектра сокращается вдвое: ΔF<sub>ОБП</sub> = F<sub>max</sub>.
+Как отмечено в конспекте, однополосная АМ позволяет эффективно
+использовать спектр канала. Однополосная модуляция – это фактически
+балансная модуляция с последующим удалением одной боковой полосы с
+помощью диодов и фильтров (конспект).</p>
+<p>Подробно преимущества и недостатки БМ и ОБП рассмотрены в вопросах 29
+и 30.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Вид</th>
+<th>Спектр</th>
+<th>Полоса</th>
+<th>Доля полезной мощности</th>
+<th>Детектор</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>АМ</td>
+<td>несущая + 2 боковые</td>
+<td>2F<sub>max</sub></td>
+<td>≤ 33 %</td>
+<td>простой диодный</td>
+</tr>
+<tr class="even">
+<td>БМ</td>
+<td>2 боковые</td>
+<td>2F<sub>max</sub></td>
+<td>100 %</td>
+<td>синхронный</td>
+</tr>
+<tr class="odd">
+<td>ОБП</td>
+<td>1 боковая</td>
+<td>F<sub>max</sub></td>
+<td>100 %</td>
+<td>синхронный</td>
+</tr>
+</tbody>
+</table>
+<div class="n"><a href="14.html">← 14</a><a href="index.html">☰</a><a href="16.html">16 →</a></div></body></html>

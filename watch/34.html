@@ -1,0 +1,115 @@
+<!doctype html><html lang="ru"><head><title>34</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="33.html">← 33</a><a href="index.html">☰</a><a href="35.html">35 →</a></div><h1>34. Что такое разрядность АЦП? Как разрядность связана с числом уровней квантования и разрешающей способностью?</h1><p><strong>Разрядность АЦП (n, N)</strong> – число двоичных разрядов
+(бит) выходного кода АЦП. Она определяет, на сколько различных уровней
+(градаций) АЦП делит свой входной диапазон (конспект: разрешение –
+точность, по оси Y количество бит в одном преобразовании).</p>
+<h2 id="число-уровней-квантования">Число уровней квантования</h2>
+<p>n-разрядный двоичный код может принимать 2<sup>n</sup> различных
+значений (от 0 до 2<sup>n</sup> − 1). Следовательно, число уровней
+квантования</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><msup><mn>2</mn><mi>n</mi></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">L = 2^n.</annotation></semantics></math></p>
+<p>Примеры (конспект):</p>
+<table>
+<thead>
+<tr class="header">
+<th>n, бит</th>
+<th>Число уровней 2<sup>n</sup></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4 (тетрада)</td>
+<td>16</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>64</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>128</td>
+</tr>
+<tr class="even">
+<td>8 (байт)</td>
+<td>256</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>512</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>1024</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>2048</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>4096</td>
+</tr>
+<tr class="odd">
+<td>14</td>
+<td>16 384</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>65 536</td>
+</tr>
+</tbody>
+</table>
+<p>Каждый дополнительный разряд <strong>удваивает</strong> число
+уровней.</p>
+<h2 id="разрешающая-способность">Разрешающая способность</h2>
+<p><strong>Разрешающая способность (разрешение)</strong> – наименьшее
+изменение входного напряжения, которое вызывает изменение выходного кода
+на единицу. Это <strong>единица младшего разряда (ЕМР, LSB)</strong> –
+шаг квантования:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>U</mi><mo>=</mo><mi>q</mi><mo>=</mo><mfrac><msub><mi>U</mi><mrow><mi>д</mi><mi>и</mi><mi>а</mi><mi>п</mi></mrow></msub><msup><mn>2</mn><mi>n</mi></msup></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">\Delta U = q = \frac{U_{диап}}{2^n},</annotation></semantics></math></p>
+<p>где U<sub>диап</sub> – полный входной диапазон (шкала) АЦП.</p>
+<p>Например, для АЦП с диапазоном 5 В:</p>
+<ul>
+<li>8 бит → ΔU = 5/256 = 19,5 мВ (как у АЦП ИКМ-кодера в лабораторной
+работе);</li>
+<li>12 бит → 5/4096 = 1,22 мВ;</li>
+<li>16 бит → 5/65 536 = 76 мкВ.</li>
+</ul>
+<p>Разрешение выражают также в относительных единицах – 1/2<sup>n</sup>
+от шкалы (0,39 % для 8 бит, 0,024 % для 12 бит) – или просто числом
+бит.</p>
+<p>На рисунке 30 видно, что при увеличении разрядности квантованный
+сигнал всё точнее повторяет исходный. Как отмечено в конспекте, если
+разрешение маленькое, сигнал передаётся грубо; если разрешение больше,
+число градаций больше и точность выше.</p>
+<h2 id="шум-квантования-и-динамический-диапазон">Шум квантования и
+динамический диапазон</h2>
+<p>Округление до ближайшего уровня вносит <strong>ошибку
+квантования</strong>, лежащую в пределах ±ΔU/2. Для сигнала, занимающего
+всю шкалу, эту ошибку рассматривают как шум с равномерным распределением
+и среднеквадратическим значением</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mrow><mi>к</mi><mi>в</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>U</mi></mrow><msqrt><mn>12</mn></msqrt></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\sigma_{кв} = \frac{\Delta U}{\sqrt{12}}.</annotation></semantics></math></p>
+<p>Отношение сигнал/шум квантования для синусоиды полной шкалы:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>N</mi><msub><mi>R</mi><mrow><mi>к</mi><mi>в</mi></mrow></msub><mo>=</mo><mn>6</mn><mo>,</mo><mn>02</mn><mspace width="0.167em"></mspace><mi>n</mi><mo>+</mo><mn>1</mn><mo>,</mo><mn>76</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">дБ</mtext><mi>.</mi></mrow><annotation encoding="application/x-tex">SNR_{кв} = 6{,}02\,n + 1{,}76\ \text{дБ}.</annotation></semantics></math></p>
+<p>Каждый дополнительный разряд улучшает отношение сигнал/шум примерно
+на 6 дБ:</p>
+<ul>
+<li>8 бит – около 50 дБ;</li>
+<li>12 бит – 74 дБ;</li>
+<li>16 бит – 98 дБ (CD-звук);</li>
+<li>24 бита – около 146 дБ (теоретически).</li>
+</ul>
+<h2 id="связь-с-выбором-ацп">Связь с выбором АЦП</h2>
+<p>Как отмечено в конспекте:</p>
+<ul>
+<li><strong>чем больше бит, тем больше разрешение</strong> – точнее
+отображается сигнал. Например, если нужно 4096 уровней градаций,
+требуется 12-разрядный АЦП (2<sup>12</sup> = 4096);</li>
+<li>но с ростом разрядности растут массогабаритные показатели,
+стоимость, время преобразования (быстродействие уменьшается), объём
+данных и требования к уровню шумов во входных цепях. Нет смысла брать
+24-битный АЦП, если шум датчика составляет 1 мВ;</li>
+<li><strong>эффективная разрядность (ENOB)</strong> реального АЦП меньше
+номинальной из-за собственных шумов и нелинейности:</li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>N</mi><mi>O</mi><mi>B</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>I</mi><mi>N</mi><mi>A</mi><mi>D</mi><mo>−</mo><mn>1</mn><mo>,</mo><mn>76</mn></mrow><mrow><mn>6</mn><mo>,</mo><mn>02</mn></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">ENOB = \frac{SINAD - 1{,}76}{6{,}02}.</annotation></semantics></math></p>
+<div class="n"><a href="33.html">← 33</a><a href="index.html">☰</a><a href="35.html">35 →</a></div></body></html>

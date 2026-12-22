@@ -1,0 +1,107 @@
+<!doctype html><html lang="ru"><head><title>13</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="12.html">← 12</a><a href="index.html">☰</a><a href="14.html">14 →</a></div><h1>13. Основные свойства преобразований Фурье (теоремы о спектрах)</h1><p>Пусть сигналу s(t) соответствует спектральная плотность S(jω): s(t) ↔︎
+S(jω). Тогда справедливы следующие свойства (теоремы).</p>
+<p><strong>1. Линейность (суперпозиция).</strong> Спектр суммы сигналов
+равен сумме их спектров:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>a</mi><mi>i</mi></msub><msub><mi>s</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>↔</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>a</mi><mi>i</mi></msub><msub><mi>S</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\sum_i a_i s_i(t) \leftrightarrow \sum_i a_i S_i(j\omega).</annotation></semantics></math></p>
+<p>Следствие: можно анализировать сложный сигнал по частям.</p>
+<p><strong>2. Теорема о сдвиге (запаздывании) сигнала во
+времени.</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>↔</mo><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo>−</mo><mi>j</mi><mi>ω</mi><msub><mi>t</mi><mn>0</mn></msub></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">s(t - t_0) \leftrightarrow S(j\omega)\,e^{-j\omega t_0}.</annotation></semantics></math></p>
+<p>Сдвиг сигнала во времени <strong>не меняет амплитудный
+спектр</strong>, а лишь добавляет к фазовому спектру линейное слагаемое
+−ωt<sub>0</sub>. Задержка в линии связи не искажает спектр по
+модулю.</p>
+<p><strong>3. Теорема о масштабе (изменении масштаба
+времени).</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>↔</mo><mfrac><mn>1</mn><mrow><mo stretchy="true" form="prefix">|</mo><mi>a</mi><mo stretchy="true" form="postfix">|</mo></mrow></mfrac><mspace width="0.167em"></mspace><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mfrac><mi>ω</mi><mi>a</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s(at) \leftrightarrow \frac{1}{|a|}\,S\left(j\frac{\omega}{a}\right).</annotation></semantics></math></p>
+<p>При сжатии сигнала во времени (a &gt; 1) его спектр расширяется в a
+раз, а уровень спектральной плотности уменьшается. При растяжении –
+наоборот. Это и есть соотношение «длительность × ширина спектра = const»
+(рисунок 14): <strong>короткие импульсы имеют широкий спектр</strong>.
+Поэтому для передачи данных с высокой скоростью (короткие импульсы)
+нужна широкая полоса канала.</p>
+<p><strong>4. Теорема о смещении спектра (умножение на гармоническое
+колебание).</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>j</mi><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi></mrow></msup><mo>↔</mo><mi>S</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>j</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>ω</mi><mo>−</mo><msub><mi>ω</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>↔</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>S</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>j</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>ω</mi><mo>−</mo><msub><mi>ω</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>S</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>j</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>ω</mi><mo>+</mo><msub><mi>ω</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s(t)\,e^{j\omega_0 t} \leftrightarrow S[j(\omega - \omega_0)], \qquad s(t)\cos\omega_0 t \leftrightarrow \frac{1}{2}S[j(\omega - \omega_0)] + \frac{1}{2}S[j(\omega + \omega_0)].</annotation></semantics></math></p>
+<p>Умножение сигнала на несущее колебание <strong>переносит его
+спектр</strong> на частоту ±ω<sub>0</sub> без изменения формы, с
+уменьшением уровня вдвое. Это <strong>математическая основа амплитудной
+модуляции</strong> и преобразования частоты: спектр видеоимпульса
+переносится в область несущей, и получается спектр радиоимпульса.</p>
+<p><strong>5. Теорема о спектре производной
+(дифференцирование).</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>↔</mo><mi>j</mi><mi>ω</mi><mspace width="0.167em"></mspace><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{ds(t)}{dt} \leftrightarrow j\omega\,S(j\omega).</annotation></semantics></math></p>
+<p>Дифференцирование подчёркивает высокие частоты (умножение на ω).
+Сигналы с резкими фронтами имеют сильные высокочастотные
+составляющие.</p>
+<p><strong>6. Теорема о спектре интеграла.</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>t</mi></msubsup><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>τ</mi><mo>↔</mo><mfrac><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>j</mi><mi>ω</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\int_{-\infty}^{t}s(\tau)\,d\tau \leftrightarrow \frac{S(j\omega)}{j\omega}</annotation></semantics></math></p>
+<p>(при S(0) = 0). Интегрирование ослабляет высокие частоты – так
+работает интегрирующая RC-цепь (фильтр нижних частот из конспекта).</p>
+<p><strong>7. Теорема о спектре свёртки.</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>*</mo><msub><mi>s</mi><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>∞</mi></msubsup><msub><mi>s</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>s</mi><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>τ</mi><mo>↔</mo><msub><mi>S</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>S</mi><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s_1(t) * s_2(t) = \int_{-\infty}^{\infty}s_1(\tau)\,s_2(t - \tau)\,d\tau \leftrightarrow S_1(j\omega)\,S_2(j\omega).</annotation></semantics></math></p>
+<p>Свёртка во времени соответствует <strong>произведению
+спектров</strong>. Это основа частотного метода анализа цепей: сигнал на
+выходе линейной цепи – свёртка входного сигнала с импульсной
+характеристикой h(t), а спектр выхода:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mrow><mi>в</mi><mi>ы</mi><mi>х</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>S</mi><mrow><mi>в</mi><mi>х</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>K</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">S_{вых}(j\omega) = S_{вх}(j\omega)\,K(j\omega).</annotation></semantics></math></p>
+<p><strong>8. Теорема о спектре произведения.</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>s</mi><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>↔</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mspace width="0.167em"></mspace><msub><mi>S</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>*</mo><msub><mi>S</mi><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s_1(t)\,s_2(t) \leftrightarrow \frac{1}{2\pi}\,S_1(j\omega) * S_2(j\omega).</annotation></semantics></math></p>
+<p>Произведение сигналов во времени соответствует свёртке спектров.
+Именно поэтому при перемножении (в модуляторах, смесителях, нелинейных
+элементах) появляются новые частоты: суммарные и разностные.</p>
+<p><strong>9. Теорема взаимозаменяемости (дуальности) частоты и
+времени.</strong> Если s(t) ↔︎ S(jω), то S(jt) ↔︎ 2π s(−ω). Например,
+прямоугольному импульсу соответствует спектр вида sinc, а сигналу вида
+sinc – прямоугольный спектр (идеальный ФНЧ).</p>
+<p><strong>10. Равенство Парсеваля (теорема об энергии):</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>∞</mi></msubsup><msup><mi>s</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>∞</mi></msubsup><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><mi>d</mi><mi>ω</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\int_{-\infty}^{\infty}s^2(t)\,dt = \frac{1}{2\pi}\int_{-\infty}^{\infty}|S(j\omega)|^2 d\omega.</annotation></semantics></math></p>
+<p>Энергия сигнала одинакова, вычисляется ли она во временной или в
+частотной области. Обобщённое равенство для двух сигналов позволяет
+вычислять взаимную энергию и корреляцию.</p>
+<p><strong>11. Свойства симметрии.</strong> Для вещественного сигнала: -
+S(−jω) = S*(jω): модуль спектра чётный, фаза нечётная; - чётный сигнал
+имеет вещественный спектр; - нечётный сигнал – чисто мнимый.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Операция над сигналом</th>
+<th>Результат в спектре</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>сумма сигналов</td>
+<td>сумма спектров</td>
+</tr>
+<tr class="even">
+<td>задержка на t<sub>0</sub></td>
+<td>множитель e<sup>−jωt<sub>0</sub></sup> (фаза)</td>
+</tr>
+<tr class="odd">
+<td>сжатие в a раз</td>
+<td>расширение спектра в a раз</td>
+</tr>
+<tr class="even">
+<td>умножение на cos ω<sub>0</sub>t</td>
+<td>перенос спектра на ±ω<sub>0</sub></td>
+</tr>
+<tr class="odd">
+<td>дифференцирование</td>
+<td>умножение на jω</td>
+</tr>
+<tr class="even">
+<td>интегрирование</td>
+<td>деление на jω</td>
+</tr>
+<tr class="odd">
+<td>свёртка</td>
+<td>произведение спектров</td>
+</tr>
+<tr class="even">
+<td>произведение</td>
+<td>свёртка спектров</td>
+</tr>
+</tbody>
+</table>
+<div class="n"><a href="12.html">← 12</a><a href="index.html">☰</a><a href="14.html">14 →</a></div></body></html>

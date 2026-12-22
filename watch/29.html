@@ -1,0 +1,84 @@
+<!doctype html><html lang="ru"><head><title>29</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="28.html">← 28</a><a href="index.html">☰</a><a href="30.html">30 →</a></div><h1>29. Что такое балансная модуляция (БМ) и модуляция с подавленной несущей? В чём их преимущества перед обычной АМ?</h1><p><strong>Балансная модуляция (БМ)</strong> – амплитудная модуляция с
+<strong>подавлением несущего колебания</strong> (полным или частичным,
+конспект). Это двухполосная модуляция с подавленной несущей (ДБП-ПН,
+DSB-SC – Double Sideband Suppressed Carrier).</p>
+<p>Термины «балансная модуляция» и «модуляция с подавленной несущей»
+обычно обозначают одно и то же; название «балансная» связано со способом
+получения – балансной (симметричной) схемой модулятора. Если несущая
+подавлена не полностью, а лишь ослаблена (её остаток служит
+пилот-сигналом для восстановления несущей в приёмнике), говорят о
+модуляции с <strong>частично подавленной несущей</strong>.</p>
+<h2 id="аналитическое-выражение-и-спектр">Аналитическое выражение и
+спектр</h2>
+<p>При БМ перемножаются модулирующий сигнал и несущая (конспект):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>Б</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{БМ}(t) = U_0\,s(t)\cos\omega_0 t.</annotation></semantics></math></p>
+<p>Для однотонального сигнала:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>Б</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mi>m</mi><mo>cos</mo><mi>Ω</mi><mi>t</mi><mo>⋅</mo><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>=</mo><mfrac><mrow><msub><mi>U</mi><mn>0</mn></msub><mi>m</mi></mrow><mn>2</mn></mfrac><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>−</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mo>+</mo><mfrac><mrow><msub><mi>U</mi><mn>0</mn></msub><mi>m</mi></mrow><mn>2</mn></mfrac><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{БМ}(t) = U_0 m\cos\Omega t\cdot\cos\omega_0 t = \frac{U_0m}{2}\cos(\omega_0 - \Omega)t + \frac{U_0m}{2}\cos(\omega_0 + \Omega)t.</annotation></semantics></math></p>
+<p>Видно, что <strong>несущей в спектре нет</strong>, остаются только
+две боковые составляющие (полосы) (рисунок 16). Ширина спектра та же,
+что у АМ: Δω = 2Ω, ΔF = 2F<sub>max</sub>.</p>
+<p><strong>Временная форма</strong> (рисунок 17): БМ-сигнал имеет вид
+биений. При переходе огибающей биений через ноль фаза высокочастотного
+заполнения скачком изменяется на 180° (изменяется знак косинуса,
+конспект). Огибающая равна |s(t)|, а не 1 + m s(t). Поэтому сообщение не
+может быть выделено простым детектором огибающей.</p>
+<h2 id="получение-бм">Получение БМ</h2>
+<ul>
+<li><strong>балансный модулятор</strong> – два одинаковых модулятора, на
+которые подаётся модулирующий сигнал в противофазе, а несущая –
+синфазно. На выходе (дифференциальный трансформатор) несущая взаимно
+компенсируется, а боковые составляющие складываются;</li>
+<li><strong>кольцевой модулятор</strong> – диодный мост (четыре диода) и
+два трансформатора (конспект: кольцевой модулятор – диодный мост,
+трансформатор). Работает как ключ, переключающий полярность сигнала с
+частотой несущей; подавляет и несущую, и модулирующий сигнал;</li>
+<li><strong>аналоговые перемножители</strong> (ячейка Гилберта) в
+интегральном исполнении;</li>
+<li>цифровое формирование.</li>
+</ul>
+<h2 id="детектирование-бм">Детектирование БМ</h2>
+<p>Только <strong>синхронное (когерентное)</strong>: сигнал умножают на
+восстановленную несущую cos(ω<sub>0</sub>t + φ) и фильтруют:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mrow><mi>в</mi><mi>ы</mi><mi>х</mi></mrow></msub><mo>∼</mo><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mi>φ</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">U_{вых} \sim s(t)\cos\varphi.</annotation></semantics></math></p>
+<p>Необходимо точное совпадение частоты и фазы опорного колебания:
+ошибка по фазе уменьшает выход, при φ = 90° сигнал пропадает, ошибка по
+частоте вызывает биения. Несущую восстанавливают по пилот-сигналу
+(частично подавленная несущая), с помощью петли Костаса или возведением
+сигнала в квадрат с последующим делением частоты.</p>
+<h2 id="преимущества-перед-обычной-ам">Преимущества перед обычной
+АМ</h2>
+<ol type="1">
+<li><strong>Энергетическая эффективность.</strong> При обычной АМ даже
+при m = 1 на несущую тратится 2/3 мощности передатчика, которая
+информации не несёт. При БМ <strong>вся мощность передатчика приходится
+на боковые полосы</strong>, содержащие информацию; энергетический
+показатель улучшается (конспект). При той же мощности передатчика
+мощность полезных составляющих в 3 раза (при m = 1) и более (при
+реальных m ≈ 0,3 – в десятки раз) больше.</li>
+<li><strong>Помехоустойчивость.</strong> При синхронном детектировании
+выигрыш g<sub>БМ</sub> = 2 против g<sub>АМ</sub> ≤ 2/3 – в 3 раза и
+более лучше по отношению сигнал/шум.</li>
+<li><strong>Нет перемодуляции.</strong> Нет ограничения m ≤ 1, так как
+нет несущей, относительно которой огибающая «переворачивается»: сигнал
+линейно отображает s(t) любой полярности.</li>
+<li><strong>Отсутствие мощной несущей</strong> уменьшает
+интерференционные помехи (свисты) от несущих соседних станций.</li>
+<li><strong>Экономичность передатчика</strong> – нет необходимости
+непрерывно излучать мощную несущую; в паузах сообщения мощность
+излучения близка к нулю.</li>
+<li>Возможность <strong>квадратурного уплотнения</strong> – на одной
+несущей, сдвинутой на 90°, можно передать два независимых БМ-сигнала
+(квадратурная модуляция, КАМ). Так в аналоговом ТВ передавались
+цветоразностные сигналы системы NTSC.</li>
+</ol>
+<h2 id="недостатки">Недостатки</h2>
+<ul>
+<li>полоса частот не уменьшается: 2F<sub>max</sub>, как у АМ;</li>
+<li>сложность приёмника: нужен синхронный детектор и система
+восстановления несущей.</li>
+</ul>
+<p><strong>Применение:</strong> - как промежуточный этап формирования
+ОБП; - в стереофоническом радиовещании (разностный сигнал на поднесущей
+38 кГц с пилот-тоном 19 кГц); - цветоразностные сигналы в телевидении
+(NTSC, PAL); - в квадратурных модуляторах цифровых систем.</p>
+<div class="n"><a href="28.html">← 28</a><a href="index.html">☰</a><a href="30.html">30 →</a></div></body></html>

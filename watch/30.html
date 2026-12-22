@@ -1,0 +1,139 @@
+<!doctype html><html lang="ru"><head><title>30</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="29.html">← 29</a><a href="index.html">☰</a><a href="31.html">31 →</a></div><h1>30. Что такое однополосная модуляция (ОБП/SSB)? Какие преимущества и недостатки она имеет по сравнению с АМ?</h1><p><strong>Однополосная модуляция (ОБП – передача с одной боковой
+полосой, SSB – Single Sideband)</strong> – вид амплитудной модуляции,
+при котором передаётся только <strong>одна боковая полоса</strong>
+(верхняя ВБП/USB или нижняя НБП/LSB), а <strong>несущая и вторая боковая
+полоса подавлены</strong> (конспект).</p>
+<p>Обоснование: обе боковые полосы АМ-сигнала содержат одну и ту же
+информацию о сообщении – это зеркальные копии. Несущая информации не
+несёт вовсе. Значит, для передачи сообщения достаточно одной боковой
+полосы (конспект: можно убрать несущую и одну боковую полосу
+частот).</p>
+<h2 id="аналитическое-выражение">Аналитическое выражение</h2>
+<p>Для однотонального сигнала (верхняя боковая):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>О</mi><mi>Б</mi><mi>П</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><msub><mi>U</mi><mn>0</mn></msub><mn>2</mn></mfrac><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{ОБП}(t) = \frac{U_0}{2}\cos(\omega_0 + \Omega)t.</annotation></semantics></math></p>
+<p>В общем случае:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>О</mi><mi>Б</mi><mi>П</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>∓</mo><mover><mi>s</mi><mo accent="true">̂</mo></mover><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>sin</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">s_{ОБП}(t) = s(t)\cos\omega_0 t \mp \hat{s}(t)\sin\omega_0 t,</annotation></semantics></math></p>
+<p>где
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>s</mi><mo accent="true">̂</mo></mover><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\hat{s}(t)</annotation></semantics></math>
+– преобразование Гильберта сигнала s(t) (сигнал, сдвинутый по фазе на
+90° на всех частотах); знак «−» – верхняя боковая, «+» – нижняя.</p>
+<p>Спектр ОБП-сигнала – копия спектра сообщения, перенесённая на частоту
+несущей без зеркального отражения (ВБП) или с отражением (НБП). Ширина
+спектра (рисунок 16):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>F</mi><mrow><mi>О</mi><mi>Б</mi><mi>П</mi></mrow></msub><mo>=</mo><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>−</mo><msub><mi>F</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub><mo>≈</mo><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">\Delta F_{ОБП} = F_{max} - F_{min} \approx F_{max}.</annotation></semantics></math></p>
+<p>Пример из конспекта: речь с полосой 300 Гц – 3 кГц занимает при ОБП
+полосу около 3 кГц, тогда как при АМ – более 6 кГц.</p>
+<h2 id="методы-формирования">Методы формирования</h2>
+<ol type="1">
+<li><p><strong>Фильтровой метод:</strong> балансный модулятор формирует
+двухполосный сигнал без несущей, затем узкополосный фильтр (кварцевый,
+электромеханический) вырезает ненужную боковую полосу (конспект:
+однополосная модуляция – балансная модуляция с помощью диодов, диодный
+мост; используется полосовая фильтрация). Трудность: боковые полосы
+разделены промежутком всего 2F<sub>min</sub> (около 600 Гц для речи),
+поэтому нужен фильтр с очень крутыми скатами. Модуляцию выполняют на
+относительно низкой промежуточной частоте, а затем переносят сигнал на
+рабочую частоту.</p></li>
+<li><p><strong>Фазовый (квадратурный) метод:</strong> два балансных
+модулятора; на один подаются s(t) и cos ω<sub>0</sub>t, на другой –
+сдвинутые на 90° сигнал
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>s</mi><mo accent="true">̂</mo></mover><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\hat{s}(t)</annotation></semantics></math>
+и sin ω<sub>0</sub>t. При сложении (или вычитании) выходов одна боковая
+полоса компенсируется. Требует точного фазовращателя на 90° во всей
+полосе сообщения.</p></li>
+<li><p><strong>Метод Уивера (третий метод)</strong> и <strong>цифровое
+формирование</strong> в процессоре сигналов.</p></li>
+</ol>
+<h2 id="детектирование">Детектирование</h2>
+<p>Синхронное (когерентное): ОБП-сигнал перемножается с колебанием
+местного генератора на частоте подавленной несущей, затем ФНЧ.
+Требования к фазе мягче, чем при БМ: ошибка по фазе лишь сдвигает фазы
+составляющих сообщения (для речи на слух незаметно). Но ошибка по
+частоте даже в 20–50 Гц смещает все частоты сообщения и искажает тембр
+речи («утиный» голос). Поэтому нужны стабильные генераторы.</p>
+<h2 id="преимущества-по-сравнению-с-ам">Преимущества по сравнению с
+АМ</h2>
+<ol type="1">
+<li><strong>Вдвое более узкая полоса частот:</strong> ΔF =
+F<sub>max</sub> вместо 2F<sub>max</sub>. В том же диапазоне можно
+разместить вдвое больше каналов – эффективное использование спектра
+канала (конспект).</li>
+<li><strong>Энергетический выигрыш:</strong> вся мощность передатчика
+приходится на одну боковую полосу, несущую информацию; мощность не
+тратится ни на несущую, ни на дублирующую полосу. При одинаковой пиковой
+мощности передатчика ОБП даёт выигрыш в отношении сигнал/шум около 8–9
+дБ и более по сравнению с АМ.</li>
+<li><strong>Выше помехоустойчивость:</strong> приёмник имеет вдвое
+меньшую полосу, следовательно, в 2 раза меньшую мощность шума на
+входе.</li>
+<li><strong>Меньше влияние селективных замираний:</strong> при
+многолучевом распространении (КВ) не возникают характерные для АМ
+искажения из-за различия фаз несущей и боковых полос.</li>
+<li><strong>Отсутствие интерференционных свистов</strong> от несущих
+соседних станций.</li>
+<li><strong>Экономичность:</strong> в паузах речи передатчик ничего не
+излучает.</li>
+</ol>
+<h2 id="недостатки">Недостатки</h2>
+<ol type="1">
+<li><strong>Сложность передатчика:</strong> нужны фильтры с очень
+крутыми скатами или точные фазовращатели, балансные модуляторы.</li>
+<li><strong>Сложность приёмника:</strong> требуется синхронный детектор
+и высокостабильный опорный генератор. Простым детектором огибающей ОБП
+не принимается.</li>
+<li><strong>Высокие требования к стабильности частоты</strong>
+передатчика и приёмника (единицы–десятки герц).</li>
+<li><strong>Непригодность для сигналов с постоянной составляющей и очень
+низкими частотами:</strong> нижние частоты сообщения трудно отделить от
+несущей. Поэтому для ТВ используют частично подавленную боковую полосу
+(ЧПБП).</li>
+<li>Искажения при неточной настройке.</li>
+</ol>
+<p><strong>Применение:</strong> - профессиональная и любительская
+КВ-радиосвязь; - морская и авиационная дальняя связь; - аналоговые
+многоканальные системы передачи с частотным разделением каналов (каналы
+по 4 кГц в кабельных линиях); - в телевидении – передача с частично
+подавленной нижней боковой полосой.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Параметр</th>
+<th>АМ</th>
+<th>БМ</th>
+<th>ОБП</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Состав спектра</td>
+<td>несущая + 2 боковые</td>
+<td>2 боковые</td>
+<td>1 боковая</td>
+</tr>
+<tr class="even">
+<td>Полоса</td>
+<td>2F<sub>max</sub></td>
+<td>2F<sub>max</sub></td>
+<td>F<sub>max</sub></td>
+</tr>
+<tr class="odd">
+<td>Доля полезной мощности</td>
+<td>≤ 33 %</td>
+<td>100 %</td>
+<td>100 %</td>
+</tr>
+<tr class="even">
+<td>Детектор</td>
+<td>простой диодный</td>
+<td>синхронный</td>
+<td>синхронный</td>
+</tr>
+<tr class="odd">
+<td>Сложность</td>
+<td>минимальная</td>
+<td>средняя</td>
+<td>высокая</td>
+</tr>
+</tbody>
+</table>
+<div class="n"><a href="29.html">← 29</a><a href="index.html">☰</a><a href="31.html">31 →</a></div></body></html>

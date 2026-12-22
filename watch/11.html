@@ -1,0 +1,75 @@
+<!doctype html><html lang="ru"><head><title>11</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="10.html">← 10</a><a href="index.html">☰</a><a href="12.html">12 →</a></div><h1>11. Спектральное представление непериодических сигналов. Спектральная плотность сигнала</h1><p>Непериодический сигнал (например, одиночный импульс) можно
+рассматривать как периодический с <strong>бесконечно большим
+периодом</strong> T → ∞. Посмотрим, что происходит со спектром при
+увеличении периода (рисунок 12):</p>
+<ul>
+<li>расстояние между спектральными линиями ω<sub>1</sub> = 2π/T
+уменьшается, линии сгущаются;</li>
+<li>амплитуды отдельных гармоник уменьшаются (пропорционально 1/T);</li>
+<li>форма огибающей спектра при этом <strong>не меняется</strong> – она
+определяется формой одиночного импульса.</li>
+</ul>
+<p>В пределе (T → ∞) расстояние между линиями становится бесконечно
+малым, спектр превращается из линейчатого в <strong>сплошной
+(непрерывный)</strong>, а амплитуды отдельных составляющих – в
+бесконечно малые. Поэтому вместо амплитуд вводят <strong>спектральную
+плотность</strong> – амплитуду, приходящуюся на единичную полосу
+частот.</p>
+<h2 id="прямое-и-обратное-преобразования-фурье">Прямое и обратное
+преобразования Фурье</h2>
+<p><strong>Спектральная плотность</strong> (прямое преобразование
+Фурье):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>∞</mi></msubsup><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo>−</mo><mi>j</mi><mi>ω</mi><mi>t</mi></mrow></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">S(j\omega) = \int_{-\infty}^{\infty}s(t)\,e^{-j\omega t}\,dt.</annotation></semantics></math></p>
+<p><strong>Восстановление сигнала по спектру</strong> (обратное
+преобразование Фурье):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>∞</mi></msubsup><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>j</mi><mi>ω</mi><mi>t</mi></mrow></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>ω</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s(t) = \frac{1}{2\pi}\int_{-\infty}^{\infty}S(j\omega)\,e^{j\omega t}\,d\omega.</annotation></semantics></math></p>
+<p>Пара этих формул называется <strong>парой преобразований
+Фурье</strong>. Они показывают, что сигнал можно представить как сумму
+бесконечного множества гармоник с бесконечно малыми амплитудами
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>ω</mi></mrow><annotation encoding="application/x-tex">\frac{1}{2\pi}S(j\omega)d\omega</annotation></semantics></math>,
+непрерывно заполняющих всю ось частот.</p>
+<p>Условие существования: сигнал абсолютно интегрируем,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mi>d</mi><mi>t</mi><mo>&lt;</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">\int|s(t)|dt &lt; \infty</annotation></semantics></math>
+(выполняется для сигналов конечной длительности и энергии).</p>
+<h2 id="свойства-спектральной-плотности">Свойства спектральной
+плотности</h2>
+<ol type="1">
+<li>S(jω) – комплексная функция:</li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mo>−</mo><mi>j</mi><mi>φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msup><mo>=</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>j</mi><mi>B</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">S(j\omega) = |S(j\omega)|\,e^{-j\varphi(\omega)} = A(\omega) - jB(\omega),</annotation></semantics></math></p>
+<p>где: - |S(jω)| – <strong>амплитудный спектр (модуль спектральной
+плотности)</strong>, размерность В·с = В/Гц; - φ(ω) – <strong>фазовый
+спектр</strong>.</p>
+<ol start="2" type="1">
+<li><p>Для вещественного сигнала модуль спектральной плотности – чётная
+функция частоты, фаза – нечётная: |S(jω)| = |S(−jω)|.</p></li>
+<li><p>Значение на нулевой частоте равно площади сигнала:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>∫</mo><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">S(0) = \int s(t)\,dt</annotation></semantics></math>.</p></li>
+<li><p><strong>Связь со спектром периодической
+последовательности:</strong> комплексные амплитуды гармоник
+периодического повторения сигнала равны значениям спектральной плотности
+одиночного импульса в точках kω<sub>1</sub>, делённым на
+период:</p></li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>C</mi><mo accent="true">̇</mo></mover><mi>k</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>T</mi></mfrac><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>k</mi><msub><mi>ω</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\dot{C}_k = \frac{1}{T}S(jk\omega_1).</annotation></semantics></math></p>
+<p>Поэтому огибающая линейчатого спектра повторяет форму |S(jω)|
+одиночного импульса (рисунок 12).</p>
+<ol start="5" type="1">
+<li><strong>Равенство Парсеваля (энергетический смысл):</strong></li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>∞</mi></msubsup><msup><mi>s</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>∞</mi></msubsup><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><mi>d</mi><mi>ω</mi><mo>=</mo><mfrac><mn>1</mn><mi>π</mi></mfrac><msubsup><mo>∫</mo><mn>0</mn><mi>∞</mi></msubsup><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><mi>d</mi><mi>ω</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">E = \int_{-\infty}^{\infty}s^2(t)\,dt = \frac{1}{2\pi}\int_{-\infty}^{\infty}|S(j\omega)|^2 d\omega = \frac{1}{\pi}\int_0^{\infty}|S(j\omega)|^2 d\omega.</annotation></semantics></math></p>
+<p>Величина |S(jω)|² называется <strong>энергетическим
+спектром</strong>: она показывает, как энергия сигнала распределена по
+частотам.</p>
+<h2 id="ширина-спектра">Ширина спектра</h2>
+<p>Теоретически спектр импульса конечной длительности бесконечен. На
+практике вводят <strong>практическую (эффективную) ширину
+спектра</strong> – полосу частот, в которой сосредоточена основная часть
+энергии сигнала (например, 90 % или 95 %), либо полосу до первого нуля
+спектральной плотности.</p>
+<p>Между длительностью сигнала τ и шириной его спектра Δf существует
+соотношение неопределённости:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>f</mi><mo>⋅</mo><mi>τ</mi><mo>≈</mo><mtext mathvariant="normal">const</mtext><mo>≈</mo><mn>1</mn><mo>,</mo></mrow><annotation encoding="application/x-tex">\Delta f\cdot\tau \approx \text{const} \approx 1,</annotation></semantics></math></p>
+<p>т. е. <strong>чем короче импульс, тем шире его спектр</strong>
+(подробно – вопрос 13, теорема о масштабе).</p>
+<div class="n"><a href="10.html">← 10</a><a href="index.html">☰</a><a href="12.html">12 →</a></div></body></html>

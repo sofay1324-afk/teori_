@@ -1,0 +1,64 @@
+<!doctype html><html lang="ru"><head><title>4</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="3.html">← 3</a><a href="index.html">☰</a><a href="5.html">5 →</a></div><h1>4. Чем отличается аддитивная помеха от мультипликативной? Приведите примеры каждой</h1><p>Отличие – в <strong>математическом характере взаимодействия помехи с
+сигналом</strong> (рисунок 5).</p>
+<h2 id="аддитивная-помеха">Аддитивная помеха</h2>
+<p><strong>Аддитивная помеха</strong> – любая помеха, действие которой
+проявляется <strong>независимо от присутствия или отсутствия
+сигнала</strong> (конспект). Она <strong>складывается</strong> с
+сигналом (принцип суперпозиции):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>n</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">x(t) = s(t) + n(t),</annotation></semantics></math></p>
+<p>где s(t) – полезный сигнал, n(t) – помеха.</p>
+<p>Особенности:</p>
+<ul>
+<li>помеха существует и тогда, когда сигнала нет (в паузах приёмник
+«шипит»);</li>
+<li>её уровень не зависит от уровня сигнала;</li>
+<li>уменьшить её влияние можно, <strong>увеличив мощность
+сигнала</strong> (повысив отношение сигнал/шум) или сузив полосу
+приёмника.</li>
+</ul>
+<p><strong>Примеры:</strong></p>
+<ul>
+<li>тепловой шум резисторов и усилителей;</li>
+<li>дробовой шум транзисторов;</li>
+<li>космические и атмосферные шумы, принимаемые антенной;</li>
+<li>импульсные индустриальные помехи (искрение, зажигание);</li>
+<li>сигнал посторонней радиостанции на соседней частоте;</li>
+<li>перекрёстные наводки в кабеле;</li>
+<li>фон сети 50 Гц в звуковом тракте.</li>
+</ul>
+<h2 id="мультипликативная-помеха">Мультипликативная помеха</h2>
+<p><strong>Мультипликативная помеха</strong> – мешающее действие,
+которое проявляется <strong>только при наличии сигнала</strong>. Она
+<strong>умножается</strong> на сигнал:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>μ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>⋅</mo><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">x(t) = \mu(t)\cdot s(t),</annotation></semantics></math></p>
+<p>где μ(t) – случайный коэффициент передачи канала.</p>
+<p>Особенности:</p>
+<ul>
+<li>если сигнала нет, нет и помехи;</li>
+<li>помеха изменяет параметры самого сигнала: амплитуду (замирания),
+фазу, форму;</li>
+<li><strong>увеличение мощности передатчика не помогает</strong>: при
+глубоком замирании сигнал ослабляется во столько же раз. Бороться с ней
+можно разнесённым приёмом (несколько антенн или частот), автоматической
+регулировкой усиления, эквалайзерами, помехоустойчивым кодированием с
+перемежением.</li>
+</ul>
+<p><strong>Примеры:</strong></p>
+<ul>
+<li><strong>замирания (фединг)</strong> при многолучевом
+распространении: сигнал приходит несколькими путями (отражения от
+зданий, ионосферы), лучи то складываются, то гасят друг друга, и
+амплитуда случайно меняется;</li>
+<li>изменение затухания радиоканала из-за осадков, тумана,
+турбулентности атмосферы;</li>
+<li>изменение параметров линии связи при изменении температуры;</li>
+<li>нестабильность коэффициента усиления усилителей;</li>
+<li>эффект Доплера при движении абонента – случайный сдвиг частоты;</li>
+<li>паразитная модуляция сигнала пульсациями напряжения питания.</li>
+</ul>
+<h2 id="на-практике">На практике</h2>
+<p>Обычно действуют обе помехи одновременно, и общая модель канала имеет
+вид:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>μ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>n</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">x(t) = \mu(t)\,s(t - \tau) + n(t),</annotation></semantics></math></p>
+<p>где τ – задержка распространения.</p>
+<div class="n"><a href="3.html">← 3</a><a href="index.html">☰</a><a href="5.html">5 →</a></div></body></html>

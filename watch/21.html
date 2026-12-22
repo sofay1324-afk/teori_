@@ -1,0 +1,58 @@
+<!doctype html><html lang="ru"><head><title>21</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="20.html">← 20</a><a href="index.html">☰</a><a href="22.html">22 →</a></div><h1>21. Что такое глубина модуляции (коэффициент модуляции)? Что происходит при перемодуляции?</h1><p><strong>Коэффициент (глубина) амплитудной модуляции m</strong> –
+отношение максимального приращения амплитуды несущей ΔU к амплитуде
+несущей в отсутствие модуляции U<sub>0</sub>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><mi>U</mi></mrow><msub><mi>U</mi><mn>0</mn></msub></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">m = \frac{\Delta U}{U_0}.</annotation></semantics></math></p>
+<p>Его удобно измерять по осциллограмме АМ-сигнала через максимальную и
+минимальную амплитуды огибающей (конспект):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mfrac><mrow><msub><mi>U</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>−</mo><msub><mi>U</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub></mrow><mrow><msub><mi>U</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>+</mo><msub><mi>U</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">m = \frac{U_{max} - U_{min}}{U_{max} + U_{min}}.</annotation></semantics></math></p>
+<p>Часто глубину модуляции выражают в процентах: M = m·100 %.</p>
+<p><strong>Смысл:</strong> m показывает, насколько сильно амплитуда
+несущей «качается» под действием сообщения:</p>
+<ul>
+<li><strong>m = 0</strong> – модуляции нет, передаётся чистая
+несущая;</li>
+<li><strong>0 &lt; m &lt; 1</strong> – нормальная модуляция: огибающая
+повторяет форму сообщения, U<sub>min</sub> &gt; 0;</li>
+<li><strong>m = 1</strong> (100 %) – предельная модуляция: в минимумах
+огибающая касается нуля (U<sub>min</sub> = 0). Этот режим даёт
+максимальную мощность боковых полос (33,3 % от общей) без
+искажений.</li>
+</ul>
+<p>Чем больше m, тем большая доля мощности приходится на боковые полосы,
+которые несут информацию (P<sub>бок</sub>/P<sub>АМ</sub> = (m²/2)/(1 +
+m²/2)), и тем лучше помехоустойчивость. Поэтому стремятся работать с
+глубокой модуляцией, но <strong>обязательно с m &lt; 1</strong>
+(конспект: глубина модуляции должна быть меньше 1, иначе –
+перемодуляция). На практике среднее значение m для речи составляет
+0,3–0,5, а пиковое ограничивают значением 0,9–0,95.</p>
+<h2 id="перемодуляция">Перемодуляция</h2>
+<p><strong>Перемодуляция</strong> – режим, при котором m &gt; 1, т. е.
+ΔU &gt; U<sub>0</sub>. Сравнение режимов показано на рисунке 22.</p>
+<p>Что происходит при перемодуляции:</p>
+<ol type="1">
+<li><strong>Огибающая перестаёт повторять форму сообщения.</strong>
+Выражение U<sub>0</sub>(1 + m cos Ωt) на части периода становится
+отрицательным. В реальном передатчике амплитуда не может быть меньше
+нуля, поэтому колебания на этих интервалах <strong>пропадают
+(обрываются)</strong>, а фаза несущей скачком меняется на 180°.</li>
+<li><strong>Нелинейные искажения при детектировании.</strong> Обычный
+амплитудный (диодный) детектор выделяет модуль огибающей |1 + m cos Ωt|.
+Вместо синусоиды получается сигнал с «отражёнными» участками и изломами
+– в принятом сообщении появляются гармоники (хрип, искажения
+звука).</li>
+<li><strong>Расширение спектра.</strong> Из-за резких изломов огибающей
+в спектре появляются составляющие на частотах ω<sub>0</sub> ± 2Ω,
+ω<sub>0</sub> ± 3Ω и т. д. Сигнал занимает полосу шире положенной
+2F<sub>max</sub> и создаёт <strong>помехи соседним каналам</strong>
+(внеполосные излучения).</li>
+<li>Информация необратимо искажается – восстановить исходный сигнал по
+принятому уже нельзя.</li>
+</ol>
+<p>Для предотвращения перемодуляции в передатчиках применяют
+ограничители и компрессоры уровня модулирующего сигнала, автоматическую
+регулировку глубины модуляции и контроль по осциллографу (по
+трапецеидальной или временной осциллограмме).</p>
+<p>Аналогичное понятие для угловой модуляции – <strong>индекс
+модуляции</strong> M = Δω/Ω (вопрос 24). Для ЧМ ограничения «меньше
+единицы» нет: индекс может быть значительно больше единицы.</p>
+<div class="n"><a href="20.html">← 20</a><a href="index.html">☰</a><a href="22.html">22 →</a></div></body></html>

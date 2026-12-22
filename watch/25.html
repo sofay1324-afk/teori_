@@ -1,0 +1,71 @@
+<!doctype html><html lang="ru"><head><title>25</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="24.html">← 24</a><a href="index.html">☰</a><a href="26.html">26 →</a></div><h1>25. Спектр однотонального ЧМ-колебания при малых и больших значениях индекса модуляции</h1><p>Однотональный ЧМ (или ФМ) сигнал:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><mi>M</mi><mo>sin</mo><mi>Ω</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s(t) = U_0\cos(\omega_0 t + M\sin\Omega t).</annotation></semantics></math></p>
+<p>С помощью разложения по <strong>функциям Бесселя первого
+рода</strong> J<sub>n</sub>(M) его можно представить в виде суммы
+гармонических составляющих:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><munderover><mo>∑</mo><mrow><mi>n</mi><mo>=</mo><mo>−</mo><mi>∞</mi></mrow><mo accent="false">∞</mo></munderover><msub><mi>J</mi><mi>n</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>M</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><mi>n</mi><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s(t) = U_0\sum_{n=-\infty}^{\infty}J_n(M)\cos(\omega_0 + n\Omega)t.</annotation></semantics></math></p>
+<p>Спектр содержит:</p>
+<ul>
+<li>несущую с амплитудой U<sub>0</sub>J<sub>0</sub>(M);</li>
+<li><strong>бесконечное число боковых составляющих</strong> на частотах
+ω<sub>0</sub> ± nΩ с амплитудами U<sub>0</sub>|J<sub>n</sub>(M)|,
+разнесённых на частоту модуляции Ω.</li>
+</ul>
+<p>Нижние боковые составляющие с нечётными номерами имеют
+противоположный знак: J<sub>−n</sub> =
+(−1)<sup>n</sup>J<sub>n</sub>.</p>
+<p>Амплитуды зависят от индекса M (рисунок 26).</p>
+<h2 id="малый-индекс-модуляции-m-1-узкополосная-чм">Малый индекс
+модуляции (M ≪ 1, узкополосная ЧМ)</h2>
+<p>При M &lt; 0,5 справедливы приближения: J<sub>0</sub>(M) ≈ 1,
+J<sub>1</sub>(M) ≈ M/2, а J<sub>n</sub> при n ≥ 2 пренебрежимо малы.
+Тогда:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><msub><mi>U</mi><mn>0</mn></msub><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><mfrac><mrow><mi>M</mi><msub><mi>U</mi><mn>0</mn></msub></mrow><mn>2</mn></mfrac><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mo>−</mo><mfrac><mrow><mi>M</mi><msub><mi>U</mi><mn>0</mn></msub></mrow><mn>2</mn></mfrac><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>−</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s(t) \approx U_0\cos\omega_0 t + \frac{MU_0}{2}\cos(\omega_0 + \Omega)t - \frac{MU_0}{2}\cos(\omega_0 - \Omega)t.</annotation></semantics></math></p>
+<p>Спектр практически совпадает со спектром АМ: несущая и две боковые
+составляющие, ширина полосы</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>F</mi><mo>≈</mo><mn>2</mn><mi>F</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\Delta F \approx 2F.</annotation></semantics></math></p>
+<p>Отличие от АМ – нижняя боковая составляющая имеет противоположную
+фазу. В результате результирующий вектор не меняется по длине, а
+«качается» по углу – изменяется фаза, а не амплитуда.</p>
+<p>Узкополосная ЧМ не даёт выигрыша в помехоустойчивости по сравнению с
+АМ; применяется, например, в радиостанциях с узкими каналами.</p>
+<h2 id="большой-индекс-модуляции-m-1-широкополосная-чм">Большой индекс
+модуляции (M ≫ 1, широкополосная ЧМ)</h2>
+<p>При больших M появляется множество значимых боковых составляющих:</p>
+<ul>
+<li>примерно M + 1 составляющих с каждой стороны от несущей имеют
+заметную амплитуду;</li>
+<li>дальше (при n &gt; M) амплитуды J<sub>n</sub>(M) быстро спадают к
+нулю.</li>
+</ul>
+<p>Амплитуда несущей J<sub>0</sub>(M) может быть малой и даже нулевой
+(при M = 2,405; 5,52; 8,65 … – нули функции Бесселя): в этом случае вся
+мощность сосредоточена в боковых составляющих. Этим пользуются для
+точной калибровки девиации.</p>
+<p>Полная мощность при этом не меняется (свойство Σ J<sub>n</sub>²(M) =
+1): угловая модуляция лишь перераспределяет мощность между
+составляющими.</p>
+<p><strong>Практическая ширина спектра</strong> ЧМ-сигнала определяется
+<strong>формулой Карсона:</strong></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><msub><mi>F</mi><mrow><mi>Ч</mi><mi>М</mi></mrow></msub><mo>≈</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>M</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>F</mi><mo>=</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>Δ</mi><msub><mi>f</mi><mi>д</mi></msub><mo>+</mo><mi>F</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\Delta F_{ЧМ} \approx 2(M + 1)F = 2(\Delta f_д + F).</annotation></semantics></math></p>
+<ul>
+<li>при M ≪ 1: ΔF ≈ 2F (как у АМ);</li>
+<li>при M ≫ 1: ΔF ≈ 2Δf<sub>д</sub> – ширина спектра определяется
+удвоенной девиацией частоты и почти не зависит от частоты
+модуляции.</li>
+</ul>
+<p><strong>Пример:</strong> в УКВ-вещании Δf<sub>д</sub> = 75 кГц,
+F<sub>max</sub> = 15 кГц, M = 5. Тогда ΔF ≈ 2(75 + 15) = 180 кГц – более
+чем в 10 раз шире, чем у АМ-сигнала с тем же сообщением (30 кГц).
+Поэтому ЧМ-вещание ведётся в диапазоне УКВ, где можно выделить широкие
+каналы.</p>
+<h2 id="значение">Значение</h2>
+<ul>
+<li>Широкополосная ЧМ – пример <strong>обмена полосы частот на
+помехоустойчивость</strong>: выигрыш в отношении сигнал/шум на выходе
+ЧМ-детектора пропорционален 3M²(M + 1) – растёт с индексом;</li>
+<li>в конспекте спектры при M<sub>чм</sub> = 0,5, M<sub>чм</sub> = 1 и
+M<sub>чм</sub> = 5 показывают, что с увеличением индекса число боковых
+составляющих растёт, а спектр расширяется.</li>
+</ul>
+<div class="n"><a href="24.html">← 24</a><a href="index.html">☰</a><a href="26.html">26 →</a></div></body></html>

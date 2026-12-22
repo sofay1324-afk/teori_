@@ -1,0 +1,69 @@
+<!doctype html><html lang="ru"><head><title>23</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="22.html">← 22</a><a href="index.html">☰</a><a href="24.html">24 →</a></div><h1>23. Сигналы с угловой модуляцией. Понятие мгновенной частоты и фазы</h1><p><strong>Угловая модуляция</strong> – общее название частотной (ЧМ) и
+фазовой (ФМ) модуляции, при которых по закону сообщения изменяется
+<strong>аргумент (угол)</strong> гармонического колебания, а амплитуда
+остаётся постоянной:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mo>cos</mo><mi>Ψ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">s(t) = U_0\cos\Psi(t),</annotation></semantics></math></p>
+<p>где Ψ(t) – <strong>полная (текущая) фаза</strong> колебания.</p>
+<p>Для немодулированной несущей полная фаза линейно растёт со
+временем:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Ψ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><msub><mi>φ</mi><mn>0</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">\Psi(t) = \omega_0 t + \varphi_0.</annotation></semantics></math></p>
+<p>При угловой модуляции к ней добавляется слагаемое, зависящее от
+сообщения (конспект):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Ψ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><mi>φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msub><mi>φ</mi><mn>0</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">\Psi(t) = \omega_0 t + \varphi(t) + \varphi_0.</annotation></semantics></math></p>
+<h2 id="мгновенная-фаза-и-мгновенная-частота">Мгновенная фаза и
+мгновенная частота</h2>
+<p><strong>Мгновенная (полная) фаза</strong> Ψ(t) – значение аргумента
+косинуса в момент t.</p>
+<p><strong>Мгновенная частота</strong> – скорость изменения полной фазы
+(конспект):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>d</mi><mi>Ψ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\omega(t) = \frac{d\Psi(t)}{dt}.</annotation></semantics></math></p>
+<p>Обратно, фаза – интеграл от мгновенной частоты:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Ψ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>t</mi></msubsup><mi>ω</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>τ</mi><mo>+</mo><msub><mi>φ</mi><mn>0</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">\Psi(t) = \int_0^t\omega(\tau)\,d\tau + \varphi_0.</annotation></semantics></math></p>
+<p>Для обычного гармонического колебания ω(t) = ω<sub>0</sub> = const.
+При угловой модуляции мгновенная частота меняется во времени.</p>
+<p>Пример: если Ψ(t) = ω<sub>0</sub>t + k s(t), то ω(t) = ω<sub>0</sub>
++ k·ds/dt.</p>
+<p><strong>Связь ЧМ и ФМ.</strong> Так как частота и фаза связаны
+производной и интегралом, изменение одного параметра всегда вызывает
+изменение другого:</p>
+<ul>
+<li>при <strong>ФМ</strong> по закону сообщения меняется фаза φ(t) =
+k<sub>ф</sub>s(t), а мгновенная частота меняется по закону
+<strong>производной</strong> сообщения;</li>
+<li>при <strong>ЧМ</strong> по закону сообщения меняется мгновенная
+частота ω(t) = ω<sub>0</sub> + k<sub>ч</sub>s(t), а фаза – по закону
+<strong>интеграла</strong> сообщения.</li>
+</ul>
+<p>Поэтому ЧМ можно получить с помощью фазового модулятора, если
+предварительно проинтегрировать модулирующий сигнал (косвенный метод
+Армстронга). ФМ – с помощью частотного модулятора, если модулирующий
+сигнал продифференцировать.</p>
+<h2 id="основные-параметры-угловой-модуляции">Основные параметры угловой
+модуляции</h2>
+<ul>
+<li><strong>девиация частоты</strong> Δω<sub>д</sub> (Δf<sub>д</sub>) –
+максимальное отклонение мгновенной частоты от несущей: Δω<sub>д</sub> =
+k<sub>ч</sub>·s<sub>max</sub> (конспект: Δω = k·s<sub>max</sub> –
+максимальное приращение частоты);</li>
+<li><strong>девиация фазы (индекс модуляции)</strong> M – максимальное
+отклонение фазы от фазы несущей, рад.</li>
+</ul>
+<p>Для однотональной модуляции они связаны соотношением</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mfrac><mrow><mi>Δ</mi><msub><mi>ω</mi><mi>д</mi></msub></mrow><mi>Ω</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">M = \frac{\Delta\omega_д}{\Omega}.</annotation></semantics></math></p>
+<p><strong>Общие свойства сигналов с угловой модуляцией:</strong></p>
+<ol type="1">
+<li><strong>Постоянство амплитуды</strong> – мощность сигнала постоянна
+и не зависит от модуляции. Передатчик работает в энергетически выгодном
+режиме, а приёмник может использовать <strong>амплитудный
+ограничитель</strong>, срезающий аддитивные амплитудные помехи. Отсюда
+высокая помехоустойчивость (конспект: при ЧМ амплитуда не меняется –
+высокая помехоустойчивость).</li>
+<li><strong>Широкий спектр</strong> – угловая модуляция нелинейная:
+спектр содержит бесконечное число боковых составляющих (вопрос 25), и
+его ширина при большом индексе значительно превышает 2F<sub>max</sub>
+(конспект: канал занимает много места).</li>
+<li>Возможность обмена полосы на помехоустойчивость.</li>
+</ol>
+<p>Временные диаграммы ЧМ и ФМ для одного и того же сообщения показаны
+на рисунке 25 (см. вопрос 24).</p>
+<div class="n"><a href="22.html">← 22</a><a href="index.html">☰</a><a href="24.html">24 →</a></div></body></html>

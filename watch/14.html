@@ -1,0 +1,75 @@
+<!doctype html><html lang="ru"><head><title>14</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="13.html">← 13</a><a href="index.html">☰</a><a href="15.html">15 →</a></div><h1>14. Виды модуляции сигналов. Сигналы с амплитудной модуляцией</h1><p><strong>Модуляция</strong> – процесс изменения одного или нескольких
+параметров высокочастотного <strong>несущего колебания</strong> по
+закону низкочастотного <strong>модулирующего (информационного)
+сигнала</strong> (подробно – вопрос 17).</p>
+<p>Несущее гармоническое колебание</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mi>m</mi></msub><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><msub><mi>φ</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">u(t) = U_m\cos(\omega_0 t + \varphi_0)</annotation></semantics></math></p>
+<p>имеет три параметра: амплитуду U<sub>m</sub>, частоту ω<sub>0</sub> и
+фазу φ<sub>0</sub>. В зависимости от того, какой из них меняется,
+различают основные виды модуляции (конспект):</p>
+<ul>
+<li><strong>амплитудная модуляция (АМ)</strong> – по закону сообщения
+изменяется амплитуда несущей;</li>
+<li><strong>частотная модуляция (ЧМ)</strong> – изменяется частота;</li>
+<li><strong>фазовая модуляция (ФМ)</strong> – изменяется фаза.</li>
+</ul>
+<p>ЧМ и ФМ объединяют общим названием <strong>угловая модуляция</strong>
+(вопрос 23).</p>
+<p>Разновидности АМ (конспект):</p>
+<ul>
+<li>АМ с двумя боковыми полосами – обычная АМ;</li>
+<li><strong>балансная модуляция</strong> (БМ) – без несущей (вопрос
+29);</li>
+<li><strong>однополосная модуляция</strong> (ОБП) – с одной боковой
+полосой (вопрос 30).</li>
+</ul>
+<p>Если несущая – последовательность импульсов, получают
+<strong>импульсные виды модуляции</strong> (конспект):</p>
+<ul>
+<li><strong>АИМ</strong> – амплитудно-импульсная;</li>
+<li><strong>ШИМ</strong> – широтно-импульсная;</li>
+<li><strong>ЧИМ</strong> – частотно-импульсная;</li>
+<li><strong>ФИМ</strong> – фазо-импульсная;</li>
+<li>цифровая <strong>ИКМ</strong> – импульсно-кодовая модуляция.</li>
+</ul>
+<p>По характеру передаваемого сообщения различают
+<strong>аналоговую</strong> и <strong>цифровую</strong> модуляцию
+(манипуляцию). Подробная классификация – вопрос 20.</p>
+<h2 id="сигналы-с-амплитудной-модуляцией">Сигналы с амплитудной
+модуляцией</h2>
+<p><strong>Идея АМ</strong> (конспект): изменение амплитуды несущего
+сигнала в зависимости от информации, которую хотим передать. АМ
+исторически была первой – её первой придумали для передачи информации по
+радио, и в начале XX века она позволила передавать радиосигналы с
+высоким качеством изображения и звука на большие расстояния.</p>
+<p>Пусть модулирующий сигнал s(t) – нормированный (|s(t)| ≤ 1).
+Амплитуда несущей изменяется по закону</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mi>m</mi><mspace width="0.167em"></mspace><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">U(t) = U_0[1 + m\,s(t)],</annotation></semantics></math></p>
+<p>и АМ-сигнал имеет вид</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>А</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mo>+</mo><mi>m</mi><mspace width="0.167em"></mspace><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><msub><mi>φ</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{АМ}(t) = U_0[1 + m\,s(t)]\cos(\omega_0 t + \varphi_0).</annotation></semantics></math></p>
+<p>Здесь U<sub>0</sub> – амплитуда несущей в отсутствие модуляции, m –
+<strong>коэффициент (глубина) модуляции</strong> (вопрос 21).</p>
+<p>Огибающая АМ-сигнала повторяет форму модулирующего сигнала (рисунок
+15): амплитуда колеблется между U<sub>max</sub> = U<sub>0</sub>(1 + m) и
+U<sub>min</sub> = U<sub>0</sub>(1 − m).</p>
+<p><strong>Однотональная АМ</strong> – модуляция одним гармоническим
+сигналом s(t) = cos Ωt (Ω ≪ ω<sub>0</sub>):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>А</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>m</mi><mo>cos</mo><mi>Ω</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{АМ}(t) = U_0(1 + m\cos\Omega t)\cos\omega_0 t.</annotation></semantics></math></p>
+<p>Аналогично записывается и ток (конспект): - i = I<sub>m</sub>cos ωt,
+где I<sub>m</sub> = I<sub>mср</sub> + ΔI·cos Ωt; - i = I<sub>mср</sub>[1
++ (ΔI/I<sub>mср</sub>)cos Ωt]cos ωt = I<sub>mср</sub>(1 + m cos Ωt)cos
+ωt.</p>
+<p>Спектр, мощность и ширина полосы АМ-сигнала – вопросы 15 и 28.</p>
+<h2 id="достоинства-и-недостатки-ам">Достоинства и недостатки АМ</h2>
+<p>Достоинства: - простота модулятора и демодулятора (диодный детектор);
+- узкая полоса (2F<sub>max</sub>) по сравнению с ЧМ; - совместимость с
+простейшими приёмниками.</p>
+<p>Недостатки: - низкая помехоустойчивость – любая аддитивная помеха
+меняет амплитуду, а значит, и принимаемое сообщение; - неэффективное
+использование мощности передатчика: основная часть мощности (не менее
+2/3) приходится на несущую, которая информации не несёт; -
+чувствительность к замираниям.</p>
+<p>Применение: радиовещание на длинных, средних и коротких волнах,
+авиационная связь (диапазон 118–137 МГц), передача изображения в
+аналоговом телевидении.</p>
+<div class="n"><a href="13.html">← 13</a><a href="index.html">☰</a><a href="15.html">15 →</a></div></body></html>

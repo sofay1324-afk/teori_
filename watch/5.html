@@ -1,0 +1,59 @@
+<!doctype html><html lang="ru"><head><title>5</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="4.html">← 4</a><a href="index.html">☰</a><a href="6.html">6 →</a></div><h1>5. Что такое отношение сигнал/шум (SNR)? Как оно связано с качеством приёма информации?</h1><p><strong>Отношение сигнал/шум</strong> (ОСШ, SNR – Signal-to-Noise
+Ratio) – отношение мощности полезного сигнала к мощности шума (помехи) в
+заданной точке тракта и в заданной полосе частот:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mfrac><msub><mi>P</mi><mi>с</mi></msub><msub><mi>P</mi><mi>ш</mi></msub></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>S</mi><mi>N</mi><msub><mi>R</mi><mrow><mi>д</mi><mi>Б</mi></mrow></msub><mo>=</mo><mn>10</mn><mo>lg</mo><mfrac><msub><mi>P</mi><mi>с</mi></msub><msub><mi>P</mi><mi>ш</mi></msub></mfrac><mo>=</mo><mn>20</mn><mo>lg</mo><mfrac><msub><mi>U</mi><mi>с</mi></msub><msub><mi>U</mi><mi>ш</mi></msub></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">q = \frac{P_с}{P_ш}, \qquad SNR_{дБ} = 10\lg\frac{P_с}{P_ш} = 20\lg\frac{U_с}{U_ш},</annotation></semantics></math></p>
+<p>где U<sub>с</sub>, U<sub>ш</sub> – действующие значения напряжений
+сигнала и шума.</p>
+<p>Например, SNR = 20 дБ означает, что мощность сигнала в 100 раз больше
+мощности шума (напряжение – в 10 раз); SNR = 0 дБ – мощности равны.</p>
+<p>На рисунке 6 показан один и тот же гармонический сигнал при разных
+отношениях сигнал/шум.</p>
+<h2 id="связь-с-качеством-приёма">Связь с качеством приёма</h2>
+<ol type="1">
+<li><p><strong>Аналоговые системы.</strong> Чем больше SNR, тем меньше
+слышен шум и тем выше разборчивость. Ориентировочные нормы:</p>
+<ul>
+<li>удовлетворительная разборчивость телефонной речи – около 20–25
+дБ;</li>
+<li>качественное радиовещание – 40–60 дБ;</li>
+<li>аудио высокого качества (CD) – более 90 дБ.</li>
+</ul>
+<p>При SNR ниже 0 дБ сигнал практически «тонет» в шуме.</p></li>
+<li><p><strong>Цифровые системы.</strong> SNR определяет
+<strong>вероятность ошибки</strong> на бит (вопрос 9): при уменьшении
+SNR ошибки растут лавинообразно. Цифровая система имеет
+<strong>пороговый эффект</strong> – до определённого SNR связь
+практически безошибочна, ниже порога резко «рассыпается».</p></li>
+<li><p><strong>Пропускная способность канала.</strong> Предельная
+скорость безошибочной передачи по каналу с белым гауссовским шумом
+определяется <strong>формулой Шеннона</strong> (из конспекта):</p></li>
+</ol>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mi>F</mi><msub><mo>log</mo><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><msub><mi>P</mi><mi>с</mi></msub><msub><mi>P</mi><mi>ш</mi></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.222em"></mspace><mtext mathvariant="normal">бит/с</mtext><mo>,</mo></mrow><annotation encoding="application/x-tex">C = F\log_2\left(1 + \frac{P_с}{P_ш}\right)\ \text{бит/с},</annotation></semantics></math></p>
+<p>где F – ширина полосы канала. Зависимость показана на рисунке 7.</p>
+<p>Из формулы следуют важные выводы:</p>
+<ul>
+<li>скорость можно повышать расширением полосы F или увеличением
+SNR;</li>
+<li>рост SNR даёт всё меньшую отдачу (логарифм). Как записано в
+конспекте, при SNR порядка 20 дБ <strong>увеличение мощности в 2 раза
+даёт только около 15 % прироста пропускной способности</strong>. Поэтому
+выгоднее снижать шум (качественные кабели, малошумящие усилители,
+охлаждение), расширять полосу, применять эффективное кодирование.</li>
+</ul>
+<h2 id="способы-повышения-snr">Способы повышения SNR</h2>
+<ul>
+<li>увеличение мощности передатчика и коэффициентов усиления
+антенн;</li>
+<li>уменьшение потерь в линии;</li>
+<li>малошумящие входные усилители;</li>
+<li>согласованная фильтрация: полоса приёмника не шире спектра
+сигнала;</li>
+<li>накопление (усреднение) повторяющегося сигнала;</li>
+<li>применение сложных сигналов и помехоустойчивых видов модуляции (ЧМ,
+ФМн).</li>
+</ul>
+<p>Помимо SNR, используют и другие показатели:
+<strong>E<sub>b</sub>/N<sub>0</sub></strong> – отношение энергии бита к
+спектральной плотности шума (в цифровой связи), отношение сигнал/(шум +
+помеха) SINR, коэффициент шума усилителя.</p>
+<div class="n"><a href="4.html">← 4</a><a href="index.html">☰</a><a href="6.html">6 →</a></div></body></html>

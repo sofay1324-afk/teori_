@@ -1,0 +1,89 @@
+<!doctype html><html lang="ru"><head><title>33</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="32.html">← 32</a><a href="index.html">☰</a><a href="34.html">34 →</a></div><h1>33. Сформулируйте теорему Котельникова (Найквиста). Каким должно быть соотношение между частотой дискретизации и максимальной частотой сигнала?</h1><h2 id="формулировка">Формулировка</h2>
+<p><strong>Теорема Котельникова (теорема отсчётов, в зарубежной
+литературе – теорема Найквиста–Шеннона):</strong> любой непрерывный
+сигнал s(t), спектр которого ограничен частотой F<sub>max</sub> (не
+содержит составляющих выше F<sub>max</sub>), полностью определяется
+последовательностью своих мгновенных значений (отсчётов), взятых через
+интервалы времени</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi><mo>≤</mo><mfrac><mn>1</mn><mrow><mn>2</mn><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\Delta t \le \frac{1}{2F_{max}}.</annotation></semantics></math></p>
+<p>Иными словами, сигнал можно <strong>точно восстановить</strong> по
+дискретным отсчётам, если частота дискретизации не меньше удвоенной
+максимальной частоты спектра сигнала:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>д</mi></msub><mo>≥</mo><mn>2</mn><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">f_д \ge 2F_{max}.</annotation></semantics></math></p>
+<p>Граничное значение f<sub>д</sub> = 2F<sub>max</sub> называется
+<strong>частотой Найквиста</strong>, а F<sub>max</sub> = f<sub>д</sub>/2
+– <strong>частотой Котельникова (Найквиста)</strong> для данной частоты
+дискретизации.</p>
+<p>Теорему сформулировал <strong>В. А. Котельников</strong> в 1933 г.; в
+1949 г. её независимо доказал К. Шеннон, а значение 2F<sub>max</sub> ещё
+в 1928 г. указал Г. Найквист.</p>
+<p>Конспект формулирует смысл теоремы так: на один период нужно не менее
+2 измерений – имея 2 цифры, можно восстановить период. Например, для
+сигнала с f<sub>max</sub> = 20 000 Гц частота дискретизации должна быть
+не менее 40 000 Гц, т. е. в 2 раза больше.</p>
+<h2 id="восстановление-сигнала-ряд-котельникова">Восстановление сигнала
+(ряд Котельникова)</h2>
+<p>Сигнал восстанавливается по отсчётам с помощью ряда Котельникова:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mo>−</mo><mi>∞</mi></mrow><mo accent="false">∞</mo></munderover><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mi>Δ</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mfrac><mrow><mo>sin</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>2</mn><mi>π</mi><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>k</mi><mi>Δ</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><mrow><mn>2</mn><mi>π</mi><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>k</mi><mi>Δ</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">s(t) = \sum_{k=-\infty}^{\infty}s(k\Delta t)\,\frac{\sin[2\pi F_{max}(t - k\Delta t)]}{2\pi F_{max}(t - k\Delta t)}.</annotation></semantics></math></p>
+<p>Каждый отсчёт «порождает» функцию вида sin x / x (функцию отсчётов),
+а их сумма даёт непрерывный сигнал. Физически это означает пропускание
+последовательности отсчётов через идеальный ФНЧ с частотой среза
+F<sub>max</sub>.</p>
+<h2 id="почему-именно-2fmax-спектральное-объяснение">Почему именно
+2F<sub>max</sub> – спектральное объяснение</h2>
+<p>При дискретизации спектр сигнала <strong>периодически
+повторяется</strong> с шагом f<sub>д</sub>: появляются копии исходного
+спектра вокруг частот f<sub>д</sub>, 2f<sub>д</sub> и т. д. Если
+f<sub>д</sub> ≥ 2F<sub>max</sub>, копии не перекрываются, и ФНЧ может
+выделить исходный спектр без искажений. Если f<sub>д</sub> &lt;
+2F<sub>max</sub>, копии <strong>перекрываются</strong> – возникает
+<strong>наложение спектров (алиасинг)</strong>: высокочастотные
+составляющие «маскируются» под низкочастотные, и восстановить исходный
+сигнал невозможно (рисунок 29).</p>
+<p>Пример: синусоида 9 Гц, дискретизированная с частотой 10 Гц, даёт
+такие же отсчёты, как синусоида 1 Гц (|9 − 10| = 1 Гц). Поэтому приёмник
+«увидит» ложный сигнал. Так же объясняется эффект «вращающихся назад»
+колёс автомобиля в кино.</p>
+<h2 id="практическое-соотношение">Практическое соотношение</h2>
+<p>Реальные сигналы не имеют строго ограниченного спектра, а реальные
+фильтры не имеют идеально крутых скатов. Поэтому на практике частоту
+дискретизации выбирают <strong>с запасом</strong>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>д</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mi>…</mi><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>F</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">f_д = (2{,}2 \ldots 5)\,F_{max},</annotation></semantics></math></p>
+<p>и перед АЦП обязательно ставят антиалиасинговый фильтр.</p>
+<p>Примеры:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Применение</th>
+<th>F<sub>max</sub></th>
+<th>f<sub>д</sub></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Телефония</td>
+<td>3,4 кГц</td>
+<td>8 кГц</td>
+</tr>
+<tr class="even">
+<td>CD-аудио</td>
+<td>20 кГц</td>
+<td>44,1 кГц</td>
+</tr>
+<tr class="odd">
+<td>Студийный звук</td>
+<td>20 кГц</td>
+<td>48 / 96 кГц</td>
+</tr>
+<tr class="even">
+<td>ИКМ-кодер стенда (10 кГц такт / 8 бит)</td>
+<td>до 625 Гц</td>
+<td>1,25 кГц</td>
+</tr>
+</tbody>
+</table>
+<p>Как отмечено в конспекте, чем выше частота дискретизации, тем больше
+измерений, тем точнее представление сигнала (иначе – потери информации),
+но тем ниже может быть доступное разрешение АЦП и тем больше поток
+данных.</p>
+<div class="n"><a href="32.html">← 32</a><a href="index.html">☰</a><a href="34.html">34 →</a></div></body></html>

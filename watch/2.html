@@ -1,0 +1,115 @@
+<!doctype html><html lang="ru"><head><title>2</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="1.html">← 1</a><a href="index.html">☰</a><a href="3.html">3 →</a></div><h1>2. Классификация сигналов. Математические модели сигналов</h1><p>Сигналы классифицируют по нескольким признакам.</p>
+<h2 id="по-степени-определённости-предсказуемости">1) По степени
+определённости (предсказуемости)</h2>
+<ul>
+<li><strong>Детерминированные</strong> – сигналы, значение которых можно
+точно определить в любой момент времени, т. е. они описываются заданной
+функцией времени (подробно – вопрос 6).</li>
+<li><strong>Случайные (стохастические, вероятностные)</strong> –
+сигналы, значения которых заранее предсказать нельзя; их можно описать
+только статистически – вероятностями, средними значениями,
+корреляционными функциями.</li>
+</ul>
+<p>Строго говоря, любой сигнал, несущий информацию, для получателя
+случаен. Детерминированные модели используют для описания испытательных
+сигналов, несущих колебаний, синхроимпульсов и для анализа цепей.</p>
+<h2 id="по-повторяемости-во-времени">2) По повторяемости во времени</h2>
+<ul>
+<li><strong>Периодические</strong> – удовлетворяют условию s(t) = s(t +
+kT) при любом целом k, где T – период. Периодический сигнал можно
+представить суммой гармонических колебаний с частотами, кратными
+основной частоте (ряд Фурье). Пример – меандр, последовательность
+импульсов (в конспекте – с обозначением периода T и длительности
+импульса τ<sub>и</sub>).</li>
+<li><strong>Непериодические</strong> – одиночные импульсы, пачки
+импульсов, речь, сигналы конечной длительности.</li>
+</ul>
+<h2 id="по-характеру-изменения-во-времени-и-по-уровню">3) По характеру
+изменения во времени и по уровню</h2>
+<p>Это важнейшая классификация (рисунок 2):</p>
+<ul>
+<li><strong>Аналоговый (непрерывный)</strong> – непрерывен и по времени,
+и по уровню: может принимать любое значение в любой момент. Пример –
+напряжение микрофона, показания термометра.</li>
+<li><strong>Дискретный</strong> – определён только в отдельные моменты
+времени (дискретизирован по времени), но в эти моменты может принимать
+любые значения. Пример – отсчёты сигнала в устройстве
+выборки-хранения.</li>
+<li><strong>Квантованный</strong> – непрерывен по времени, но принимает
+лишь разрешённые уровни.</li>
+<li><strong>Цифровой</strong> – дискретен по времени и квантован по
+уровню; каждый отсчёт записан числом (кодом).</li>
+</ul>
+<h2 id="по-форме-и-полосе-частот">4) По форме и полосе частот</h2>
+<ul>
+<li><strong>Видеосигналы (видеоимпульсы)</strong> – спектр сосредоточен
+вблизи нулевой частоты: прямоугольные импульсы постоянного тока,
+однополярные и биполярные (конспект, лекция 4).</li>
+<li><strong>Радиосигналы (радиоимпульсы)</strong> – высокочастотные
+колебания, огибающая которых повторяет видеосигнал; спектр сосредоточен
+около несущей частоты.</li>
+<li><strong>Узкополосные</strong> и <strong>широкополосные</strong> – по
+отношению ширины спектра к средней частоте.</li>
+</ul>
+<h2 id="по-базе-сигнала">5) По базе сигнала</h2>
+<p>База сигнала B<sub>с</sub> = T<sub>с</sub>·F<sub>с</sub> –
+произведение длительности на ширину спектра.</p>
+<ul>
+<li><strong>Простые сигналы:</strong> B<sub>с</sub> ≈ 1
+(узкополосные);</li>
+<li><strong>Сложные (шумоподобные) сигналы:</strong> B<sub>с</sub> ≫ 1
+(широкополосные). Применяются в системах с кодовым разделением каналов
+(CDMA), в GPS, радиолокации.</li>
+</ul>
+<h2 id="по-энергетическим-свойствам">6) По энергетическим свойствам</h2>
+<ul>
+<li><strong>Сигналы с конечной энергией</strong> (импульсные,
+ограниченные во времени): E = ∫s²(t)dt &lt; ∞.</li>
+<li><strong>Сигналы с конечной средней мощностью</strong>
+(периодические, стационарные случайные процессы).</li>
+</ul>
+<h2 id="основные-параметры-сигнала-из-конспекта">Основные параметры
+сигнала (из конспекта)</h2>
+<ul>
+<li>амплитуда – максимальное отклонение от нуля;</li>
+<li>частота f – количество периодов в секунду, Гц;</li>
+<li>период T = 1/f – время одного полного цикла;</li>
+<li>фаза – начальное смещение колебания;</li>
+<li><strong>длительность сигнала</strong> T<sub>с</sub>;</li>
+<li><strong>динамический диапазон</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>с</mi></msub><mo>=</mo><mn>10</mn><mo>lg</mo><mfrac displaystyle="true"><msub><mi>P</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><msub><mi>P</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub></mfrac></mrow><annotation encoding="application/x-tex">D_с = 10\lg\dfrac{P_{max}}{P_{min}}</annotation></semantics></math>,
+дБ. Например, для слуха – от порога слышимости 20 мкПа до болевого
+порога 60 Па, это около 130 дБ;</li>
+<li><strong>ширина спектра</strong> F<sub>с</sub> (для телефонного
+сигнала 300–3400 Гц, т. е. около 3 кГц);</li>
+<li><strong>объём сигнала</strong> V<sub>с</sub> =
+T<sub>с</sub>·F<sub>с</sub>·D<sub>с</sub>. Сигнал можно передать по
+каналу, если объём канала не меньше объёма сигнала.</li>
+</ul>
+<h2 id="математические-модели-сигналов">Математические модели
+сигналов</h2>
+<p><strong>Гармонический сигнал</strong> – простейшая детерминированная
+модель:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mi>m</mi></msub><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><msub><mi>φ</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">u(t) = U_m\cos(\omega_0 t + \varphi_0),</annotation></semantics></math></p>
+<p>где U<sub>m</sub> – амплитуда, ω<sub>0</sub> = 2πf<sub>0</sub> –
+круговая частота, φ<sub>0</sub> – начальная фаза.</p>
+<p><strong>Периодический сигнал</strong> – ряд Фурье (вопрос 10):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><msub><mi>a</mi><mn>0</mn></msub><mn>2</mn></mfrac><mo>+</mo><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mo accent="false">∞</mo></munderover><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>a</mi><mi>k</mi></msub><mo>cos</mo><mi>k</mi><msub><mi>ω</mi><mn>1</mn></msub><mi>t</mi><mo>+</mo><msub><mi>b</mi><mi>k</mi></msub><mo>sin</mo><mi>k</mi><msub><mi>ω</mi><mn>1</mn></msub><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s(t) = \frac{a_0}{2} + \sum_{k=1}^{\infty}\left(a_k\cos k\omega_1 t + b_k\sin k\omega_1 t\right).</annotation></semantics></math></p>
+<p><strong>Непериодический сигнал</strong> – интеграл Фурье и
+спектральная плотность S(jω) (вопрос 11).</p>
+<p><strong>Импульсные сигналы</strong> описывают с помощью единичной
+ступенчатой функции 1(t) и дельта-функции δ(t). Например, прямоугольный
+импульс длительностью τ:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">[</mo><mn>1</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>1</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s(t) = A\,[1(t) - 1(t-\tau)].</annotation></semantics></math></p>
+<p><strong>Модулированные сигналы:</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>cos</mo><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><mi>φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s(t) = A(t)\cos[\omega_0 t + \varphi(t)]</annotation></semantics></math>,
+где A(t) – огибающая, φ(t) – фаза.</p>
+<p><strong>Дискретный сигнал</strong> – последовательность отсчётов
+s(kT<sub>д</sub>), где T<sub>д</sub> – интервал дискретизации.</p>
+<p><strong>Случайные сигналы</strong> описывают законом распределения
+(например, нормальным, вопрос 6), математическим ожиданием, дисперсией,
+корреляционной функцией и спектральной плотностью мощности.</p>
+<p><strong>Геометрическая модель</strong> – сигнал представляется
+вектором в многомерном пространстве; такое представление удобно для
+анализа цифровых сигналов и помехоустойчивости.</p>
+<div class="n"><a href="1.html">← 1</a><a href="index.html">☰</a><a href="3.html">3 →</a></div></body></html>

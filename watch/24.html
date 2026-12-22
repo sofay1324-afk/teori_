@@ -1,0 +1,117 @@
+<!doctype html><html lang="ru"><head><title>24</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="disabled-adaptations" content="watch"><style>body{background:#000;color:#fff;font:15px/1.4 -apple-system,sans-serif;margin:0;padding:6px}a{color:#6cb4ff}h1{font-size:16px}h2,h3{font-size:15px;color:#ffd166}table{font-size:11px;border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #555;padding:2px}math{font-size:14px}math[display=block]{overflow-x:auto;display:block}.n{display:flex;justify-content:space-between;margin:12px 0;font-size:16px}li{margin:3px 0}</style></head><body><div class="n"><a href="23.html">← 23</a><a href="index.html">☰</a><a href="25.html">25 →</a></div><h1>24. Фазовая модуляция (ФМ) и частотная модуляция (ЧМ)</h1><p>Частотную модуляцию предложил американский инженер <strong>Эдвин
+Армстронг</strong> в 1930-х годах (в конспекте – 1933 г.). Её ввели для
+борьбы с основной проблемой АМ: на большом расстоянии сигнал смешивается
+с помехами, и меняется амплитуда (конспект).</p>
+<h2 id="фазовая-модуляция">Фазовая модуляция</h2>
+<p>При <strong>ФМ</strong> приращение фазы несущей пропорционально
+модулирующему сигналу:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>k</mi><mi>ф</mi></msub><mspace width="0.167em"></mspace><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\varphi(t) = k_ф\,s(t),</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>Ф</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mo>cos</mo><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><msub><mi>k</mi><mi>ф</mi></msub><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msub><mi>φ</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">s_{ФМ}(t) = U_0\cos[\omega_0 t + k_ф s(t) + \varphi_0],</annotation></semantics></math></p>
+<p>где k<sub>ф</sub> – коэффициент пропорциональности (крутизна фазовой
+модуляционной характеристики), рад/В.</p>
+<p>Полная фаза ФМ-сигнала (конспект): Ψ(t) = ω<sub>0</sub>t + k s(t).
+Коэффициент k – девиация фазы, или <strong>индекс ФМ</strong>:
+M<sub>ФМ</sub> = k·s<sub>max</sub> = Δφ<sub>max</sub>. Чем больше k, тем
+шире полоса частот (конспект).</p>
+<p>Мгновенная частота ФМ-сигнала:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>d</mi><mi>Ψ</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><msub><mi>k</mi><mi>ф</mi></msub><mfrac><mrow><mi>d</mi><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\omega(t) = \frac{d\Psi}{dt} = \omega_0 + k_ф\frac{ds(t)}{dt}.</annotation></semantics></math></p>
+<p>Для однотонального сигнала s(t) = cos Ωt:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>Ф</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><mi>M</mi><mo>cos</mo><mi>Ω</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>M</mi><mo>=</mo><msub><mi>k</mi><mi>ф</mi></msub><msub><mi>U</mi><mi>Ω</mi></msub><mo>=</mo><mi>Δ</mi><msub><mi>φ</mi><mrow><mi>m</mi><mi>a</mi><mi>x</mi></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{ФМ}(t) = U_0\cos(\omega_0 t + M\cos\Omega t), \qquad M = k_фU_\Omega = \Delta\varphi_{max}.</annotation></semantics></math></p>
+<p>Девиация частоты при ФМ Δω<sub>д</sub> = MΩ – <strong>растёт
+пропорционально частоте модуляции</strong>, а индекс M от частоты
+модуляции не зависит.</p>
+<h2 id="частотная-модуляция">Частотная модуляция</h2>
+<p>При <strong>ЧМ</strong> отклонение мгновенной частоты от несущей
+пропорционально модулирующему сигналу (конспект):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>ω</mi><mn>0</mn></msub><mo>+</mo><msub><mi>k</mi><mi>ч</mi></msub><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\omega(t) = \omega_0 + k_ч s(t).</annotation></semantics></math></p>
+<p>Фаза – интеграл частоты:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Ψ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><msub><mi>k</mi><mi>ч</mi></msub><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>t</mi></msubsup><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>τ</mi><mo>+</mo><msub><mi>φ</mi><mn>0</mn></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">\Psi(t) = \omega_0 t + k_ч\int_{-\infty}^{t}s(\tau)\,d\tau + \varphi_0,</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>Ч</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mo>cos</mo><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><msub><mi>k</mi><mi>ч</mi></msub><msubsup><mo>∫</mo><mrow><mo>−</mo><mi>∞</mi></mrow><mi>t</mi></msubsup><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>τ</mi><mo>+</mo><msub><mi>φ</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{ЧМ}(t) = U_0\cos\left[\omega_0 t + k_ч\int_{-\infty}^{t}s(\tau)\,d\tau + \varphi_0\right].</annotation></semantics></math></p>
+<p>Для однотонального модулирующего сигнала s(t) = U<sub>Ω</sub>cos Ωt
+(конспект):</p>
+<ul>
+<li><strong>девиация частоты</strong> Δω<sub>д</sub> =
+k<sub>ч</sub>U<sub>Ω</sub> (параметр a<sub>чм</sub> в конспекте меняется
+от −1 до +1);</li>
+<li><strong>индекс частотной модуляции:</strong></li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>M</mi><mrow><mi>Ч</mi><mi>М</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>Δ</mi><msub><mi>ω</mi><mi>д</mi></msub></mrow><mi>Ω</mi></mfrac><mo>=</mo><mfrac><mrow><mi>Δ</mi><msub><mi>f</mi><mi>д</mi></msub></mrow><mi>F</mi></mfrac><mo>;</mo></mrow><annotation encoding="application/x-tex">M_{ЧМ} = \frac{\Delta\omega_д}{\Omega} = \frac{\Delta f_д}{F};</annotation></semantics></math></p>
+<ul>
+<li><strong>математическая модель однотонального
+ЧМ-сигнала:</strong></li>
+</ul>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>Ч</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mi>m</mi></msub><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>−</mo><msub><mi>M</mi><mrow><mi>Ч</mi><mi>М</mi></mrow></msub><mo>cos</mo><mi>Ω</mi><mi>t</mi><mo>+</mo><msub><mi>φ</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">s_{ЧМ}(t) = U_m\sin(\omega_0 t - M_{ЧМ}\cos\Omega t + \varphi_0)</annotation></semantics></math></p>
+<p>или</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mrow><mi>Ч</mi><mi>М</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>U</mi><mn>0</mn></msub><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ω</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><mi>M</mi><mo>sin</mo><mi>Ω</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">s_{ЧМ}(t) = U_0\cos(\omega_0 t + M\sin\Omega t).</annotation></semantics></math></p>
+<p>При ЧМ <strong>девиация частоты не зависит от частоты
+модуляции</strong>, а индекс M обратно пропорционален Ω.</p>
+<h2 id="сравнение-чм-и-фм">Сравнение ЧМ и ФМ</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Признак</th>
+<th>ФМ</th>
+<th>ЧМ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>По закону s(t) меняется</td>
+<td>фаза φ(t)</td>
+<td>мгновенная частота ω(t)</td>
+</tr>
+<tr class="even">
+<td>Мгновенная частота</td>
+<td>ω<sub>0</sub> + k<sub>ф</sub>·ds/dt</td>
+<td>ω<sub>0</sub> + k<sub>ч</sub>·s(t)</td>
+</tr>
+<tr class="odd">
+<td>Фаза</td>
+<td>ω<sub>0</sub>t + k<sub>ф</sub>·s(t)</td>
+<td>ω<sub>0</sub>t + k<sub>ч</sub>·∫s dt</td>
+</tr>
+<tr class="even">
+<td>Индекс M при однотональной модуляции</td>
+<td>k<sub>ф</sub>U<sub>Ω</sub>, не зависит от Ω</td>
+<td>k<sub>ч</sub>U<sub>Ω</sub>/Ω, обратно пропорционален Ω</td>
+</tr>
+<tr class="odd">
+<td>Девиация частоты</td>
+<td>MΩ, растёт с Ω</td>
+<td>k<sub>ч</sub>U<sub>Ω</sub>, не зависит от Ω</td>
+</tr>
+<tr class="even">
+<td>Ширина спектра</td>
+<td>растёт с частотой модуляции</td>
+<td>почти постоянна (при M ≫ 1)</td>
+</tr>
+</tbody>
+</table>
+<p>При однотональной модуляции по временной диаграмме ЧМ и ФМ различить
+нельзя: оба сигнала выглядят как синусоида с меняющейся частотой.
+Разница видна только при сравнении с модулирующим сигналом (рисунок
+25):</p>
+<ul>
+<li>при ЧМ частота максимальна там, где максимален сам сигнал s(t);</li>
+<li>при ФМ частота максимальна там, где s(t) быстрее всего растёт.</li>
+</ul>
+<p><strong>Применение ЧМ</strong> (конспект): - УКВ-радиовещание (88–108
+МГц, девиация 50–75 кГц); - звуковое сопровождение аналогового
+телевидения. Картинка из 625 строк, у каждой своя яркость, передаётся с
+помощью АМ, а звук – с помощью ЧМ; - системы спутникового телевидения и
+радиовещания; - сотовая телефонная связь (аналоговые стандарты первого
+поколения); - радиостанции; - радиорелейная связь.</p>
+<p><strong>Линейная частотная модуляция (ЛЧМ)</strong> (конспект, лекция
+9) – частота меняется линейно во времени (например, от 20 до 85 кГц).
+ЛЧМ-сигналы позволяют получить полезный сигнал на фоне шумов – выделять
+сигналы, лежащие ниже уровня шума (выигрыш около 40 дБ). Применяются в
+радиолокации, эхолотах, ультразвуке.</p>
+<p><strong>Применение ФМ:</strong> - в цифровой форме (ФМн, QPSK) –
+спутниковая связь, Wi-Fi, сотовая связь; - как промежуточный этап при
+получении ЧМ.</p>
+<div class="n"><a href="23.html">← 23</a><a href="index.html">☰</a><a href="25.html">25 →</a></div></body></html>
